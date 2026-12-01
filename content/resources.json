@@ -1,5 +1,89 @@
 [
  {
+  "id": "1am/english/test-t1-4",
+  "slug": "test-t1-4",
+  "level": "1am",
+  "subject": "english",
+  "type": "test",
+  "trimester": 1,
+  "n": 4,
+  "file": "/files/1am/english/test/t1-4.pdf",
+  "solution": "/files/1am/english/test/t1-4-sol.pdf",
+  "size": 96557,
+  "pages": 1,
+  "added": "2026-12-01",
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في اللغة الإنجليزية (النموذج 4) — السنة الأولى متوسط مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في اللغة الإنجليزية (النموذج 4) للسنة الأولى متوسط (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: reading: An email from a pen friend، the verb to be: negative form، wh- questions: what, where, how old، the indefinite articles a / an، written expression: reply to an email. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "3as/islamic/test-t1-4",
+  "slug": "test-t1-4",
+  "level": "3as",
+  "subject": "islamic",
+  "type": "test",
+  "trimester": 1,
+  "n": 4,
+  "file": "/files/3as/islamic/test/t1-4.pdf",
+  "solution": "/files/3as/islamic/test/t1-4-sol.pdf",
+  "size": 78158,
+  "pages": 1,
+  "added": "2026-12-01",
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في العلوم الإسلامية (النموذج 4) — السنة الثالثة ثانوي مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في العلوم الإسلامية (النموذج 4) — السنة الثالثة ثانوي (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: الحرية الشخصية ومدى ارتباطها بحقوق الآخرين، حديث السفينة (رواه البخاري)، ضوابط الحرية الشخصية ومجالاتها، قاعدة «لا ضرر ولا ضرار»، وضعية: «أنا حرّ في بيتي». للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "4am/islamic/exam-t1-3",
+  "slug": "exam-t1-3",
+  "level": "4am",
+  "subject": "islamic",
+  "type": "exam",
+  "trimester": 1,
+  "n": 3,
+  "file": "/files/4am/islamic/exam/t1-3.pdf",
+  "solution": "/files/4am/islamic/exam/t1-3-sol.pdf",
+  "size": 83282,
+  "pages": 1,
+  "added": "2026-12-01",
+  "html": true,
+  "title": {
+   "ar": "اختبار الفصل الأول في التربية الإسلامية (النموذج 3) — السنة الرابعة متوسط مع الحل"
+  },
+  "description": {
+   "ar": "اختبار الفصل الأول في التربية الإسلامية (النموذج 3) للسنة الرابعة متوسط (المدة: ساعة ونصف). موضوع مقترح مع الحل المفصل يتناول: التثبت من الأخبار: آية الحجرات 6، خطر الإشاعة وحديث «كفى بالمرء كذبًا»، الحج: تعريفه وحكمه وأركانه، الفرق بين الركن والواجب في الحج، الوضعية الإدماجية: إشاعة في مجموعة القسم. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "5ap/history/test-t1-4",
+  "slug": "test-t1-4",
+  "level": "5ap",
+  "subject": "history",
+  "type": "test",
+  "trimester": 1,
+  "n": 4,
+  "file": "/files/5ap/history/test/t1-4.pdf",
+  "solution": "/files/5ap/history/test/t1-4-sol.pdf",
+  "size": 79245,
+  "pages": 1,
+  "added": "2026-12-01",
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في التاريخ (النموذج 4) — السنة الخامسة ابتدائي مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في التاريخ (النموذج 4) للسنة الخامسة ابتدائي (المدة: 45 دقيقة). موضوع مقترح مع الحل المفصل يتناول: السياسة الاستعمارية الفرنسية في الجزائر، مصادرة الأراضي وتوطين المعمرين، محاربة اللغة العربية والتعليم، قانون الأهالي 1881، وضعية: الفلاح الجزائري في أرضه. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
   "id": "1am/informatics/test-t1-4",
   "slug": "test-t1-4",
   "level": "1am",
