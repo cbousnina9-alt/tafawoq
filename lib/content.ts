@@ -36,7 +36,8 @@ export const countOf = (level: string, subject?: string) => resourcesOf(level, s
 export const findResource = (level: string, subject: string, slug: string) =>
   resources.find((r) => r.level === level && r.subject === subject && r.slug === slug);
 
-export const resourceUrl = (l: Locale, r: Resource) => `/${l}/${r.level}/${r.subject}/${r.slug}`;
+// صفحة الورقة موجودة بالعربية فقط، مهما كانت لغة الواجهة
+export const resourceUrl = (_l: Locale, r: Resource) => `/ar/${r.level}/${r.subject}/${r.slug}`;
 
 // ---------- العناوين (مهمة جدًا للسيو) ----------
 export function levelPhrase(l: Locale, lv: Level) {

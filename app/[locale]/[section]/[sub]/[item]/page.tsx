@@ -13,12 +13,14 @@ import { Breadcrumbs, JsonLd } from '@/components/Seo';
 import { levelById, subjects, trimesters, types } from '@/lib/catalog';
 import { findResource, formatSize, renderedOf, resourceDescription, resources, resourcesOf, resourceTitle } from '@/lib/content';
 import { t } from '@/lib/i18n';
-import { abs, alternates, locales, site, type Locale, robotsFor } from '@/lib/site';
+import { abs, alternates, site, type Locale, robotsFor } from '@/lib/site';
 
 type P = { params: Promise<{ locale: Locale; section: string; sub: string; item: string }> };
 
 export const dynamicParams = false;
-export const generateStaticParams = () => locales.flatMap((locale) => resources.map((r) => ({ locale, section: r.level, sub: r.subject, item: r.slug })));
+// صفحات الأوراق تُولَّد بالعربية فقط (الواجهتان الفرنسية والإنجليزية غير مفهرستين، وتوجّهان إليها):
+// يقلّص عدد الملفات تحت حد Cloudflare Pages (20 000 ملف).
+export const generateStaticParams = () => resources.map((r) => ({ locale: 'ar' as Locale, section: r.level, sub: r.subject, item: r.slug }));
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { locale, section, sub, item } = await params;

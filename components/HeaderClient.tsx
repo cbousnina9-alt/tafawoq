@@ -16,6 +16,8 @@ export function LangSwitch({ locale }: { locale: Locale }) {
         let rest = parts.slice(1);
         // المقالات والمنوعات موجودة بلغة واحدة: نوجّه إلى الصفحة الرئيسية للغة الأخرى
         if (l !== locale && rest.length >= 1 && (categoryIds.includes(rest[0]) || rest[0] === 'library')) rest = [];
+        // صفحة الورقة بالعربية فقط: نوجّه إلى صفحة المادة في اللغة الأخرى
+        if (l !== 'ar' && rest.length === 3) rest = rest.slice(0, 2);
         const href = `/${[l, ...rest].join('/')}`;
         return (
           <a key={l} href={href} hrefLang={l} lang={l} aria-current={l === locale ? 'true' : undefined}>
