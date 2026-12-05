@@ -1,5 +1,89 @@
 [
  {
+  "id": "1am/civic/test-t1-4",
+  "slug": "test-t1-4",
+  "level": "1am",
+  "subject": "civic",
+  "type": "test",
+  "trimester": 1,
+  "n": 4,
+  "file": "/files/1am/civic/test/t1-4.pdf",
+  "solution": "/files/1am/civic/test/t1-4-sol.pdf",
+  "size": 77217,
+  "pages": 1,
+  "added": "2026-12-05",
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في التربية المدنية (النموذج 4) — السنة الأولى متوسط مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في التربية المدنية (النموذج 4) — السنة الأولى متوسط (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: الحي: مكوناته ومرافقه، حقوق الجار وآداب الجوار، التطوع والعمل الجماعي في الحي، نظافة المحيط، الوضعية الإدماجية: حديقة الحي المهملة. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "3as/physics/test-t1-4",
+  "slug": "test-t1-4",
+  "level": "3as",
+  "subject": "physics",
+  "type": "test",
+  "trimester": 1,
+  "n": 4,
+  "file": "/files/3as/physics/test/t1-4.pdf",
+  "solution": "/files/3as/physics/test/t1-4-sol.pdf",
+  "size": 101051,
+  "pages": 2,
+  "added": "2026-12-05",
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في العلوم الفيزيائية — السنة الثالثة ثانوي علوم تجريبية (النموذج 4) مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في العلوم الفيزيائية — السنة الثالثة ثانوي علوم تجريبية (النموذج 4) (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: المتابعة الزمنية لتحول كيميائي بقياس الناقلية، إماهة 2-كلورو-2-ميثيل بروبان، العلاقة بين الناقلية النوعية والتقدم، زمن نصف التفاعل، التفكك β⁺ للفلور 18 والتصوير الطبي، النشاط الإشعاعي وعدد الأنوية. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "4am/english/test-t1-5",
+  "slug": "test-t1-5",
+  "level": "4am",
+  "subject": "english",
+  "type": "test",
+  "trimester": 1,
+  "n": 5,
+  "file": "/files/4am/english/test/t1-5.pdf",
+  "solution": "/files/4am/english/test/t1-5-sol.pdf",
+  "size": 92642,
+  "pages": 2,
+  "added": "2026-12-05",
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في اللغة الإنجليزية (النموذج 5) — السنة الرابعة متوسط مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في اللغة الإنجليزية (النموذج 5) — السنة الرابعة متوسط (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: reading: My dream job، comprehension and reference، would like to / want to + verb، jobs and the suffixes -er, -or, -ist، be good at + noun، written expression: the job you would like to do. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "5ap/english/test-t1-4",
+  "slug": "test-t1-4",
+  "level": "5ap",
+  "subject": "english",
+  "type": "test",
+  "trimester": 1,
+  "n": 4,
+  "file": "/files/5ap/english/test/t1-4.pdf",
+  "solution": "/files/5ap/english/test/t1-4-sol.pdf",
+  "size": 99765,
+  "pages": 1,
+  "added": "2026-12-05",
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في اللغة الإنجليزية (النموذج 4) — السنة الخامسة ابتدائي مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في اللغة الإنجليزية (النموذج 4) للسنة الخامسة ابتدائي (المدة: 45 دقيقة). موضوع مقترح مع الحل المفصل يتناول: reading: A cold day in Setif، the weather: sunny, rainy, cold, hot، the four seasons، clothes: coat, scarf, boots، written expression: what I wear today. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
   "id": "1am/science/exam-t1-5",
   "slug": "exam-t1-5",
   "level": "1am",
