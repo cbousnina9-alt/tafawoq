@@ -1,5 +1,89 @@
 [
  {
+  "id": "1am/islamic/test-t1-4",
+  "slug": "test-t1-4",
+  "level": "1am",
+  "subject": "islamic",
+  "type": "test",
+  "trimester": 1,
+  "n": 4,
+  "file": "/files/1am/islamic/test/t1-4.pdf",
+  "solution": "/files/1am/islamic/test/t1-4-sol.pdf",
+  "size": 81867,
+  "pages": 1,
+  "added": "2026-12-07",
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في التربية الإسلامية (النموذج 4) — السنة الأولى متوسط مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في التربية الإسلامية (النموذج 4) — السنة الأولى متوسط (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: سورة الفاتحة: الحفظ والمعنى، حديث: إنما الأعمال بالنيات، الإخلاص في العمل، وضعية: حملة تنظيف المؤسسة. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "3as/science/test-t1-4",
+  "slug": "test-t1-4",
+  "level": "3as",
+  "subject": "science",
+  "type": "test",
+  "trimester": 1,
+  "n": 4,
+  "file": "/files/3as/science/test/t1-4.pdf",
+  "solution": "/files/3as/science/test/t1-4-sol.pdf",
+  "size": 81802,
+  "pages": 1,
+  "added": "2026-12-07",
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في علوم الطبيعة والحياة — السنة الثالثة ثانوي علوم تجريبية (النموذج 4) مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في علوم الطبيعة والحياة — السنة الثالثة ثانوي علوم تجريبية (النموذج 4) (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: بنية الجسم المضاد: السلاسل الثقيلة والخفيفة والجسور ثنائية الكبريت، المنطقة المتغيرة وموقع تثبيت محدد المستضد، اختبار الانتشار المناعي في الهلام (أوشترلوني)، إقصاء المعقد المناعي بالبلعمة، الخلايا البلازمية: أصلها ودورها. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "4am/science/test-t1-3",
+  "slug": "test-t1-3",
+  "level": "4am",
+  "subject": "science",
+  "type": "test",
+  "trimester": 1,
+  "n": 3,
+  "file": "/files/4am/science/test/t1-3.pdf",
+  "solution": "/files/4am/science/test/t1-3-sol.pdf",
+  "size": 87310,
+  "pages": 2,
+  "added": "2026-12-07",
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في علوم الطبيعة والحياة (النموذج 3) — السنة الرابعة متوسط مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في علوم الطبيعة والحياة (النموذج 3) — السنة الرابعة متوسط (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: مؤشرات الذات: محددات الكريات الحمراء، نظام الزمر الدموية ABO، اختبار الارتصاص، شروط نقل الدم: المعطي العام والآخذ العام. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "5ap/french/exam-t1-4",
+  "slug": "exam-t1-4",
+  "level": "5ap",
+  "subject": "french",
+  "type": "exam",
+  "trimester": 1,
+  "n": 4,
+  "file": "/files/5ap/french/exam/t1-4.pdf",
+  "solution": "/files/5ap/french/exam/t1-4-sol.pdf",
+  "size": 95554,
+  "pages": 2,
+  "added": "2026-12-07",
+  "html": true,
+  "title": {
+   "ar": "اختبار الفصل الأول في اللغة الفرنسية (النموذج 4) — السنة الخامسة ابتدائي مع الحل"
+  },
+  "description": {
+   "ar": "اختبار الفصل الأول في اللغة الفرنسية (النموذج 4) — السنة الخامسة ابتدائي (المدة: ساعة ونصف). موضوع مقترح مع الحل المفصل يتناول: compréhension: La bibliothèque du quartier، le présent de prendre et venir، les homophones a/à et est/et، production: présenter son livre préféré. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
   "id": "1am/history-geo/test-t1-3",
   "slug": "test-t1-3",
   "level": "1am",
