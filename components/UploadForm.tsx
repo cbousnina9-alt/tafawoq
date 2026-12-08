@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { levels, subjects } from '@/lib/catalog';
-import type { Locale } from '@/lib/site';
+import { site, type Locale } from '@/lib/site';
 
 type Status = 'idle' | 'sending' | 'done' | 'error';
 
@@ -97,14 +97,34 @@ export default function UploadForm({ locale, contactHref }: { locale: Locale; co
     );
   }
 
+  if (ready === false) {
+    // الاستقبال من الموقع غير مفعّل: نرسل الموضوع بالبريد الإلكتروني (طريقة كاملة بدل نموذج معطّل)
+    const subject = L('موضوع جديد لموقع تفوّق', 'Nouveau sujet pour Tafawoq', 'New paper for Tafawoq');
+    const body = L(
+      'المستوى:\nالمادة:\nالفصل:\nالنوع (فرض / اختبار / سلسلة تمارين):\nهل معه الحل؟\nالاسم الذي تريد ذكره (اختياري):\n\nأرفقت صور الموضوع أو ملف PDF بهذه الرسالة، وأؤكد أنه من إعدادي أو أن لدي حق مشاركته.',
+      'Niveau :\nMatière :\nTrimestre :\nType :\nAvec corrigé ?\nNom à citer (facultatif) :\n\nPhotos ou PDF du sujet en pièce jointe.',
+      'Level:\nSubject:\nTerm:\nType:\nWith answers?\nName to credit (optional):\n\nPhotos or PDF attached.',
+    );
+    const href = `mailto:${site.contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    return (
+      <div className="up-mail">
+        <h2>{L('أرسل الموضوع عبر البريد الإلكتروني', 'Envoie le sujet par e-mail', 'Send the paper by email')}</h2>
+        <ol>
+          <li>{L('اضغط على الزر أسفله: تُفتح رسالة جاهزة في تطبيق البريد.', 'Clique sur le bouton : un message prêt s’ouvre.', 'Tap the button: a ready-made message opens.')}</li>
+          <li>{L('أكمل المعلومات (المستوى، المادة، الفصل) وأرفق صورة واضحة لكل صفحة أو ملف PDF.', 'Complète les informations et joins les photos ou le PDF.', 'Fill in the details and attach the photos or PDF.')}</li>
+          <li>{L('أرسل الرسالة. نراجع الموضوع ونكتبه في ورقة نظيفة مع الحل، ثم ننشره خلال أيام.', 'Envoie : nous le publions sous quelques jours.', 'Send it: we publish it within a few days.')}</li>
+        </ol>
+        <p><a className="btn btn-primary" href={href}>{L('إرسال الموضوع بالبريد', 'Envoyer par e-mail', 'Send by email')}</a></p>
+        <p className="up-fine">
+          {L('أو راسلنا مباشرة على ', 'Ou écris-nous à ', 'Or write to ')}<a href={`mailto:${site.contactEmail}`} dir="ltr">{site.contactEmail}</a>
+          {L('. نقبل المواضيع التي أعددتها بنفسك أو التي تملك حق مشاركتها، ولا ننشر بريدك الإلكتروني أبدًا.', '. Ton e-mail ne sera jamais publié.', '. Your email is never published.')}
+        </p>
+      </div>
+    );
+  }
+
   return (
     <form ref={formRef} className="form up-form" onSubmit={onSubmit} noValidate={false}>
-      {ready === false && (
-        <p className="up-warn">
-          {L('الإرسال من الموقع غير متاح مؤقتًا. يمكنك إرسال الموضوع عبر ', 'L’envoi est momentanément indisponible. Utilise la ', 'Uploading is temporarily unavailable. Please use the ')}
-          <a href={contactHref}>{L('صفحة اتصل بنا', 'page Contact', 'contact page')}</a>.
-        </p>
-      )}
 
       <fieldset className="up-group">
         <legend>{L('1. عن الموضوع', '1. Le sujet', '1. The paper')}</legend>
@@ -195,10 +215,10 @@ export default function UploadForm({ locale, contactHref }: { locale: Locale; co
       </fieldset>
 
       <input type="text" name="website" tabIndex={-1} autoComplete="off" className="up-hp" aria-hidden />
-      <label className="up-check up-consent"><input type="checkbox" name="consent" required /> {L('أؤكد أن هذا موضوع حقيقي من مؤسسة تعليمية أو من إعدادي، وأوافق على نشره مجانًا في الموقع.', 'Je confirme que ce sujet est authentique et j’accepte sa publication gratuite.', 'I confirm this paper is genuine and agree to its free publication.')}</label>
+      <label className="up-check up-consent"><input type="checkbox" name="consent" required /> {L('أؤكد أن هذا الموضوع من إعدادي أو أن لدي حق مشاركته، وأوافق على نشره مجانًا في الموقع.', 'Je confirme que ce sujet est authentique et j’accepte sa publication gratuite.', 'I confirm this paper is genuine and agree to its free publication.')}</label>
 
       {error && <p className="up-err" role="alert">{error}</p>}
-      <button className="btn btn-primary up-send" type="submit" disabled={status === 'sending' || ready === false}>
+      <button className="btn btn-primary up-send" type="submit" disabled={status === 'sending'}>
         {status === 'sending' ? L('جارٍ الإرسال…', 'Envoi…', 'Sending…') : L('أرسل الموضوع', 'Envoyer le sujet', 'Send the paper')}
       </button>
       <p className="up-fine">{L('لا ننشر بريدك الإلكتروني أبدًا. نراجع كل موضوع ونكتبه بخط واضح قبل نشره.', 'Ton e-mail ne sera jamais publié.', 'Your email is never published.')}</p>

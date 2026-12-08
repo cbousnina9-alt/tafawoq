@@ -149,8 +149,8 @@ export default async function ResourcePage({ params }: P) {
             </div>
           )}
           <Link className="share-card desk-only" href={`/${locale}/upload`}>
-            <b>{L('عندك موضوع جاء في مؤسستك؟', 'Tu as un sujet de ton établissement ?', 'Have a paper from your school?')}</b>
-            <span>{L('أرسله لنا وننشره مع الحل باسمك.', 'Envoie-le, nous le publions avec ton nom.', 'Send it — we publish it with your name.')}</span>
+            <b>{L('أستاذ وعندك موضوع من إعدادك؟', 'Tu as préparé un sujet ?', 'Wrote a paper of your own?')}</b>
+            <span>{L('أرسله لنا وننشره مع الحل وباسمك إن أردت.', 'Envoie-le, nous le publions avec ton nom.', 'Send it — we publish it with your name.')}</span>
             <span className="share-btn">{L('أرسل موضوعًا', 'Envoyer', 'Send')}</span>
           </Link>
           <AdSlot pos="sidebar" format="rectangle" />

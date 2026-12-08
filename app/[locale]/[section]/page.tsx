@@ -8,15 +8,15 @@ import { Breadcrumbs, JsonLd } from '@/components/Seo';
 import { categories, categoryIds, levelById, levels, stages, stageIds, subjects, type StageId } from '@/lib/catalog';
 import { articlesOf, countOf, resourcesOf } from '@/lib/content';
 import { t } from '@/lib/i18n';
-import { levelSeo, stageSeo } from '@/lib/seo';
-import { abs, alternates, locales, site, type Locale, robotsFor } from '@/lib/site';
+import { levelSeo, stageGuide, stageSeo } from '@/lib/seo';
+import { abs, alternates, builtLocales, locales, site, type Locale, robotsFor } from '@/lib/site';
 
 type P = { params: Promise<{ locale: Locale; section: string }> };
 
 export const dynamicParams = false;
 export function generateStaticParams() {
   // لا نولّد إلا الصفحات التي فيها محتوى فعلي (لا صفحات فارغة أو «قريبًا»)
-  return locales.flatMap((locale) => [
+  return builtLocales.flatMap((locale) => [
     ...stageIds,
     ...levels.filter((l) => countOf(l.id)).map((l) => l.id),
     ...(articlesOf(locale).length ? ['library'] : []),
@@ -43,7 +43,8 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   }
   if (section === 'library') return { title: libraryText[locale].h1, description: libraryText[locale].desc, alternates: alternates(locale, '/library', locales.filter((x) => articlesOf(x).length > 0)), robots: articlesOf(locale).length > 0 ? { index: true, follow: true } : { index: false, follow: true } };
   const c = categories[section];
-  const has = articlesOf(locale, section).length > 0;
+  // صفحة القسم لا تُفهرس إلا إذا جمعت 3 مقالات على الأقل (أقل من ذلك صفحة رقيقة)
+  const has = articlesOf(locale, section).length >= 3;
   return { title: c.name[locale], description: c.desc[locale], alternates: alternates(locale, `/${section}`, locales.filter((x) => articlesOf(x, section).length > 0)), robots: has ? { index: true, follow: true } : { index: false, follow: true } };
 }
 
@@ -79,6 +80,12 @@ export default async function SectionPage({ params }: P) {
               </section>
             );
           })}
+          {locale === 'ar' && stageGuide[section as StageId] && (
+            <section className="section stage-guide">
+              <h2>{stageGuide[section as StageId]!.h2}</h2>
+              {stageGuide[section as StageId]!.paras.map((t, i) => <p key={i}>{t}</p>)}
+            </section>
+          )}
         </div>
       </>
     );

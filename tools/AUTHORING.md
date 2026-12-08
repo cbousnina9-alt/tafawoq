@@ -59,3 +59,9 @@ Cloudflare Pages accepts at most **20,000 files** per deployment. `npm run build
 `scripts/prune-export.mjs` after the export, which removes the duplicate `__next._full.txt` files and prints the
 remaining count (each new paper adds about 17 files). If the count approaches 20,000, the deploy will fail with
 "Build failed" — tell the owner rather than deleting content.
+
+## Arabic interface only
+
+The site is built and indexed in Arabic only (`builtLocales` in `lib/site.ts`); `/fr/*` and `/en/*` redirect to
+`/ar/*`. Do not add French or English duplicates of pages. Articles go in `content/articles/` with `lang: ar`, and
+their `title` and `description` must be quoted in the front matter when they contain a colon.

@@ -5,6 +5,9 @@
 export const locales = ['ar', 'fr', 'en'] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = 'ar';
+// الواجهات التي تُبنى فعلًا. المحتوى كله بالعربية، فالواجهتان الفرنسية والإنجليزية (نفس المواضيع بقوائم مترجمة)
+// معطّلتان: روابطهما القديمة تحوَّل (301) إلى العربية عبر public/_redirects. لإعادتهما أضف 'fr' و'en' هنا.
+export const builtLocales: readonly Locale[] = ['ar'];
 
 export const site = {
   // اسم العلامة (يظهر في الشعار والعناوين)

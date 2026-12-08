@@ -6,7 +6,7 @@ import { alternates, type Locale } from '@/lib/site';
 
 type P = { params: Promise<{ locale: Locale }> };
 const lead = {
-  ar: 'جاءك فرض أو اختبار في مؤسستك؟ صوّره وأرسله لنا، نكتبه في ورقة نظيفة مع الحل وننشره مجانًا ليستفيد منه آلاف التلاميذ في كل الولايات.',
+  ar: 'أستاذ أعددت فرضًا أو اختبارًا، أو تلميذ عندك موضوع تملك حق مشاركته؟ أرسله لنا، نكتبه في ورقة نظيفة مع الحل وننشره مجانًا ليستفيد منه التلاميذ في كل الولايات.',
   fr: 'Tu as eu un devoir ou un examen ? Prends-le en photo et envoie-le : nous le publions gratuitement avec son corrigé.',
   en: 'Had a test or exam at school? Snap a photo and send it — we publish it for free with an answer key.',
 };

@@ -1,6 +1,8 @@
 https://tafawoq-dz.netlify.app/* https://tafawoq.site/:splat 301!
 http://tafawoq-dz.netlify.app/* https://tafawoq.site/:splat 301!
 /   /ar   301
-# Paper pages exist only in Arabic
-/fr/:level/:subject/:item   /ar/:level/:subject/:item   301
-/en/:level/:subject/:item   /ar/:level/:subject/:item   301
+# The site is Arabic only: the old French/English interfaces redirect to the same page in Arabic
+/fr   /ar   301
+/en   /ar   301
+/fr/*   /ar/:splat   301
+/en/*   /ar/:splat   301

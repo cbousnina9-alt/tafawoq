@@ -11,10 +11,10 @@ import AdsScript from '@/components/AdsScript';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import { t } from '@/lib/i18n';
-import { dirOf, isLocale, locales, site, type Locale, robotsFor } from '@/lib/site';
+import { builtLocales, dirOf, isLocale, site, type Locale, robotsFor } from '@/lib/site';
 
 export const dynamicParams = false;
-export const generateStaticParams = () => locales.map((locale) => ({ locale }));
+export const generateStaticParams = () => builtLocales.map((locale) => ({ locale }));
 
 export const viewport: Viewport = { themeColor: '#2251e3', width: 'device-width', initialScale: 1 };
 

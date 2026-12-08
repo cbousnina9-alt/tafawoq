@@ -901,3 +901,10 @@ aside .ad, aside .ad-placeholder { min-height: 250px; margin: 0; }
 .prose th { background: var(--ink-soft); color: var(--ink-deep); }
 .prose tr:last-child td { background: #fff8dc; font-weight: 700; }
 .prose blockquote { margin: 12px 0; padding: 10px 14px; border-inline-start: 4px solid var(--marker); background: var(--marker-soft); border-radius: 8px; }
+
+/* إرسال موضوع بالبريد (عندما لا يكون الاستقبال من الموقع مفعّلًا) */
+.up-mail { max-width: 720px; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; background: #f8faff; }
+.up-mail h2 { margin: 0 0 8px; font-size: 1.15rem; color: var(--ink-deep); }
+.up-mail ol { margin: 0 0 14px; padding-inline-start: 1.3em; line-height: 1.8; }
+.stage-guide { max-width: 860px; line-height: 1.9; }
+.stage-guide h2 { margin-bottom: 8px; }

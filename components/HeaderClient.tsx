@@ -4,15 +4,16 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { categoryIds } from '@/lib/catalog';
-import { locales, type Locale } from '@/lib/site';
+import { builtLocales, type Locale } from '@/lib/site';
 import { CloseIcon, MenuIcon } from './Icons';
 
 export function LangSwitch({ locale }: { locale: Locale }) {
   const path = usePathname() || `/${locale}`;
   const parts = path.split('/').filter(Boolean);
+  if (builtLocales.length < 2) return null;
   return (
     <div className="lang-switch" role="navigation" aria-label="language">
-      {locales.map((l) => {
+      {builtLocales.map((l) => {
         let rest = parts.slice(1);
         // المقالات والمنوعات موجودة بلغة واحدة: نوجّه إلى الصفحة الرئيسية للغة الأخرى
         if (l !== locale && rest.length >= 1 && (categoryIds.includes(rest[0]) || rest[0] === 'library')) rest = [];

@@ -11,14 +11,14 @@ import { categories, levelById, levels, stages, subjects, trimesters, types } fr
 import { articles, articlesOf, resourcesOf } from '@/lib/content';
 import { t } from '@/lib/i18n';
 import { subjectSeo } from '@/lib/seo';
-import { abs, alternates, locales, site, type Locale, robotsFor } from '@/lib/site';
+import { abs, alternates, builtLocales, site, type Locale, robotsFor } from '@/lib/site';
 
 type P = { params: Promise<{ locale: Locale; section: string; sub: string }> };
 
 export const dynamicParams = false;
 export function generateStaticParams() {
-  const subjectPages = locales.flatMap((locale) => levels.flatMap((lv) => lv.subjects.filter((sub) => resourcesOf(lv.id, sub).length > 0).map((sub) => ({ locale, section: lv.id, sub }))));
-  const articlePages = articles().map((a) => ({ locale: a.lang, section: a.category, sub: a.slug }));
+  const subjectPages = builtLocales.flatMap((locale) => levels.flatMap((lv) => lv.subjects.filter((sub) => resourcesOf(lv.id, sub).length > 0).map((sub) => ({ locale, section: lv.id, sub }))));
+  const articlePages = articles().filter((a) => builtLocales.includes(a.lang)).map((a) => ({ locale: a.lang, section: a.category, sub: a.slug }));
   return [...subjectPages, ...articlePages];
 }
 
