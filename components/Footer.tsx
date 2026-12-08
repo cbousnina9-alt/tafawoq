@@ -33,7 +33,8 @@ export default function Footer({ locale }: { locale: Locale }) {
             <div>
               <h3>{d.library}</h3>
               <ul>
-                {Object.entries(categories).filter(([id]) => articlesOf(locale, id).length > 0).map(([id, c]) => (
+                <li><Link href={`/${locale}/library`}>{locale === 'ar' ? 'كل المقالات' : locale === 'fr' ? 'Tous les articles' : 'All articles'}</Link></li>
+                {Object.entries(categories).filter(([id]) => articlesOf(locale, id).length >= 3).map(([id, c]) => (
                   <li key={id}><Link href={`/${locale}/${id}`}>{c.name[locale]}</Link></li>
                 ))}
               </ul>

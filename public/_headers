@@ -7,3 +7,8 @@
 /inbox/*
   X-Robots-Tag: noindex, nofollow
   Cache-Control: no-store
+# The site lives on tafawoq.site: keep the Cloudflare Pages copies out of search results
+https://tafawoq-9sz.pages.dev/*
+  X-Robots-Tag: noindex
+https://:version.tafawoq-9sz.pages.dev/*
+  X-Robots-Tag: noindex

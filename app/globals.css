@@ -908,3 +908,9 @@ aside .ad, aside .ad-placeholder { min-height: 250px; margin: 0; }
 .up-mail ol { margin: 0 0 14px; padding-inline-start: 1.3em; line-height: 1.8; }
 .stage-guide { max-width: 860px; line-height: 1.9; }
 .stage-guide h2 { margin-bottom: 8px; }
+
+/* صفحة المادة: محاور المواضيع ودليل المراجعة */
+.subject-guide { color: var(--text); line-height: 1.9; }
+.subject-guide h3 { font-size: 1rem; margin: 18px 0 8px; }
+.topic-list { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.topic-list li { background: var(--ink-soft); color: var(--ink-deep); border-radius: 999px; padding: 4px 12px; font-size: 0.88rem; line-height: 1.6; }

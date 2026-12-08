@@ -8,7 +8,8 @@ import { Breadcrumbs, JsonLd } from '@/components/Seo';
 import SubjectIcon from '@/components/SubjectIcon';
 import { ArrowIcon, CapIcon } from '@/components/Icons';
 import { categories, levelById, levels, stages, subjects, trimesters, types } from '@/lib/catalog';
-import { articles, articlesOf, resourcesOf } from '@/lib/content';
+import { articles, articlesOf, renderedOf, resourcesOf, type Resource } from '@/lib/content';
+import { subjectGuideFor } from '@/lib/guides';
 import { t } from '@/lib/i18n';
 import { subjectSeo } from '@/lib/seo';
 import { abs, alternates, builtLocales, site, type Locale, robotsFor } from '@/lib/site';
@@ -54,6 +55,9 @@ export default async function SubPage({ params }: P) {
     const list = resourcesOf(lv.id, sub);
     const rows = toRows(locale, list);
     const url = `/${locale}/${lv.id}/${sub}`;
+    // نص الصفحة: ملخص من بيانات المواضيع الفعلية + محاورها + دليل مكتوب للمادة في هذه المرحلة
+    const guide = locale === 'ar' ? subjectGuideFor(lv, sub) : undefined;
+    const topics = locale === 'ar' ? pickTopics(list.flatMap((r) => renderedOf(r)?.meta.topics ?? []), 14) : [];
     const pair = lv.examFor ? levelById(lv.examFor) : lv.exam ? levels.find((x) => x.examFor === lv.id) : undefined;
     const L = (ar: string, fr: string, en: string) => ({ ar, fr, en })[locale];
     const subName = subjects[sub].name[locale];
@@ -140,12 +144,23 @@ export default async function SubPage({ params }: P) {
           </div>
           <AdSlot pos="inContent" />
           {locale === 'ar' && rows.length > 0 && (
-            <section className="seo-text" style={{ marginTop: 24 }}>
-              <h2>حول {lv.exam ? 'مواضيع' : 'فروض واختبارات'} {subjects[sub].name.ar} — {lv.name.ar}</h2>
-              <p>
-                تضم هذه الصفحة {rows.length} {rows.length > 10 ? 'ملفًا' : 'ملفات'} في مادة {subjects[sub].name.ar} {lv.exam ? `للتحضير ل${lv.name.ar}` : `في ${lv.name.ar}`}، مطابقة لمحتوى المنهاج الجزائري.
-                استعمل خانة التصفية لاختيار الفصل أو نوع الموضوع، وافتح أي موضوع لتقرأه مباشرة على الصفحة أو تحمّله مجانًا بصيغة PDF. المواضيع التي تحمل علامة «مع الحل» مرفقة بتصحيح نموذجي وسلم تنقيط يساعدك على تقييم نفسك بعد المحاولة.
-              </p>
+            <section className="seo-text subject-guide" style={{ marginTop: 24 }}>
+              <h2>{lv.exam ? `مواضيع ${subjects[sub].name.ar} ${withL(lv.name.ar)}: ماذا تجد في هذه الصفحة؟` : `${subjects[sub].name.ar} في ${lv.name.ar}: ماذا تجد في هذه الصفحة؟`}</h2>
+              <p>{summaryAr(list, lv.exam ? `في مادة ${subjects[sub].name.ar} على نمط ${lv.name.ar}` : `في مادة ${subjects[sub].name.ar} ${withL(lv.name.ar)}`)}</p>
+              {topics.length > 0 && (
+                <>
+                  <h3>المحاور التي تغطيها هذه المواضيع</h3>
+                  <ul className="topic-list">
+                    {topics.map((x) => <li key={x} dir={/[\u0600-\u06FF]/.test(x) ? 'rtl' : 'ltr'}>{x}</li>)}
+                  </ul>
+                </>
+              )}
+              {guide && (
+                <>
+                  <h3>{lv.exam ? `كيف تستعد لمادة ${subjects[sub].name.ar} في ${lv.name.ar}؟` : `كيف تراجع ${subjects[sub].name.ar} في هذه المرحلة؟`}</h3>
+                  <p>{guide}</p>
+                </>
+              )}
             </section>
           )}
         </div>
@@ -219,4 +234,64 @@ export default async function SubPage({ params }: P) {
       />
     </>
   );
+}
+
+// ---------- ملخص صفحة المادة بالعربية (من بيانات المواضيع) ----------
+/** «ل» + الاسم: السنة → للسنة، شهادة → لشهادة */
+function withL(name: string) {
+  return name.startsWith('ال') ? `لل${name.slice(2)}` : `ل${name}`;
+}
+type Forms = [string, string, string, string]; // 1، 2، من 3 إلى 10، 11 فأكثر
+const typeForms: Record<string, Forms> = {
+  test: ['فرض واحد', 'فرضان', 'فروض', 'فرضًا'],
+  exam: ['اختبار واحد', 'اختباران', 'اختبارات', 'اختبارًا'],
+  mock: ['موضوع تجريبي واحد', 'موضوعان تجريبيان', 'مواضيع تجريبية', 'موضوعًا تجريبيًا'],
+  exercises: ['سلسلة تمارين واحدة', 'سلسلتا تمارين', 'سلاسل تمارين', 'سلسلة تمارين'],
+  summary: ['ملخص واحد', 'ملخصان', 'ملخصات', 'ملخصًا'],
+  lesson: ['درس واحد', 'درسان', 'دروس', 'درسًا'],
+  official: ['موضوع رسمي واحد', 'موضوعان رسميان', 'مواضيع رسمية', 'موضوعًا رسميًا'],
+};
+const nAr = (n: number, f: Forms) => (n === 1 ? f[0] : n === 2 ? f[1] : n <= 10 ? `${n} ${f[2]}` : `${n} ${f[3]}`);
+const ordinals = { 1: 'الأول', 2: 'الثاني', 3: 'الثالث' } as const;
+
+function summaryAr(list: Resource[], scope: string) {
+  const total = nAr(list.length, ['موضوعًا واحدًا', 'موضوعين', 'مواضيع', 'موضوعًا']);
+  const parts = Object.keys(typeForms)
+    .map((k) => [k, list.filter((r) => r.type === k).length] as const)
+    .filter(([, n]) => n > 0)
+    .map(([k, n]) => nAr(n, typeForms[k]));
+  const kinds = parts.length > 1 ? `: ${parts.join(' و')}` : '';
+  const terms = [...new Set(list.map((r) => r.trimester).filter((x): x is 1 | 2 | 3 => Boolean(x)))].sort();
+  const when = terms.length === 3 ? ' (الفصول الثلاثة)' : terms.length === 2 ? ` (الفصلان ${ordinals[terms[0]]} و${ordinals[terms[1]]})` : terms.length === 1 ? ` (الفصل ${ordinals[terms[0]]})` : '';
+  const graded = list.some((r) => ['test', 'exam', 'mock', 'official'].includes(r.type));
+  const what = graded ? 'بالحل المفصل وسلم التنقيط' : 'بالحل المفصل';
+  const sol = list.filter((r) => r.solution).length;
+  const solTxt = sol === list.length ? `كلها مرفقة ${what}.` : `منها ${nAr(sol, ['موضوع واحد', 'موضوعان', 'مواضيع', 'موضوعًا'])} مرفقة ${what}.`;
+  return `تضم هذه الصفحة ${total} ${scope}${when}${kinds}. ${solTxt} يمكنك قراءة كل موضوع على الصفحة مباشرة، وإظهار الحل بعد المحاولة، أو تحميله مجانًا بصيغة PDF للطباعة. واستعمل خانة التصفية أعلاه لاختيار الفصل أو نوع الموضوع.`;
+}
+
+/** محاور متنوعة: نحذف الوضعيات والمحاور التي تكرر محورًا سبقها (نفس الكلمات تقريبًا) */
+const STOP = new Set(['في', 'من', 'على', 'إلى', 'مع', 'عن', 'و', 'the', 'a', 'an', 'and', 'of', 'to', 'de', 'du', 'des', 'la', 'le', 'les', 'et', 'à', 'en', 'un', 'une']);
+function words(x: string) {
+  return new Set(
+    x.toLowerCase().split(/[\s:،,؛;()«»"'\/–—-]+/)
+      .map((w) => w.replace(/^و(?=ال)/, '').replace(/^ال/, ''))
+      .filter((w) => w.length > 1 && !STOP.has(w)),
+  );
+}
+function pickTopics(all: string[], max: number) {
+  const out: { t: string; w: Set<string> }[] = [];
+  for (const t of all) {
+    if (/^(ال)?وضعية/.test(t) || out.some((o) => o.t === t)) continue;
+    const w = words(t);
+    if (!w.size) continue;
+    const dup = out.some((o) => {
+      let common = 0;
+      w.forEach((x) => { if (o.w.has(x)) common++; });
+      return common / Math.min(w.size, o.w.size) >= 0.6;
+    });
+    if (!dup) out.push({ t, w });
+    if (out.length >= max) break;
+  }
+  return out.map((o) => o.t);
 }

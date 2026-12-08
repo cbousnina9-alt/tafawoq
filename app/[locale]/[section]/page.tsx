@@ -9,6 +9,7 @@ import { categories, categoryIds, levelById, levels, stages, stageIds, subjects,
 import { articlesOf, countOf, resourcesOf } from '@/lib/content';
 import { t } from '@/lib/i18n';
 import { levelSeo, stageGuide, stageSeo } from '@/lib/seo';
+import { levelGuide } from '@/lib/guides';
 import { abs, alternates, builtLocales, locales, site, type Locale, robotsFor } from '@/lib/site';
 
 type P = { params: Promise<{ locale: Locale; section: string }> };
@@ -25,7 +26,7 @@ export function generateStaticParams() {
 }
 
 const libraryText = {
-  ar: { h1: 'منوعات: نصائح، قصص، ألغاز ووثائق', desc: 'مقالات ونصائح للمراجعة، قصص للأطفال، ألغاز مع الحل ووثائق للأساتذة.' },
+  ar: { h1: 'مقالات ونصائح: طرق المراجعة وملخصات الدروس', desc: 'مقالات تساعد التلميذ والولي: طرق المراجعة وتنظيم الوقت، ملخصات دروس مع أمثلة محلولة، منهجيات الامتحانات الرسمية، وألغاز مع الحل.' },
   fr: { h1: 'Bibliothèque : conseils, histoires et énigmes', desc: 'Conseils de révision, histoires pour enfants, énigmes et documents pour enseignants.' },
   en: { h1: 'Library: tips, stories and riddles', desc: 'Revision tips, stories for children, riddles and teaching documents.' },
 };
@@ -116,6 +117,12 @@ export default async function SectionPage({ params }: P) {
                 <Link className="btn btn-ghost" href={`/${locale}/${lv.examFor}`}>{d.prepareFor} {levelById(lv.examFor)!.name[locale]}</Link>
               </p>
             )}
+            {locale === 'ar' && levelGuide[lv.id] && (
+              <section className="section stage-guide">
+                <h2>{levelGuide[lv.id].h2}</h2>
+                {levelGuide[lv.id].paras.map((x, i) => <p key={i}>{x}</p>)}
+              </section>
+            )}
             <AdSlot pos="inContent" />
             {latest.length > 0 && (
               <section className="section" style={{ paddingTop: 10 }}>
@@ -154,7 +161,7 @@ export default async function SectionPage({ params }: P) {
         <div className="wrap">
           <section className="section">
             <div className="subject-grid">
-              {categoryIds.filter((c) => articlesOf(locale, c).length).map((c) => (
+              {categoryIds.filter((c) => articlesOf(locale, c).length >= 3).map((c) => (
                 <Link key={c} href={`/${locale}/${c}`}>
                   {categories[c].name[locale]}
                   <span className="count">{articlesOf(locale, c).length}</span>
