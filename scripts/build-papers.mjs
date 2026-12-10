@@ -43,8 +43,11 @@ function renderMath(html) {
 }
 
 const TERM = { 1: 'الأول', 2: 'الثاني', 3: 'الثالث' };
-const SCHOOL_YEAR = process.env.SCHOOL_YEAR || '2025/2026';
-const SESSION = process.env.EXAM_SESSION || '2026';
+// السنة الدراسية تبدأ في سبتمبر: تُحسب تلقائيًا حتى لا تبقى قديمة على أوراق PDF
+const _now = new Date();
+const _y = _now.getMonth() >= 7 ? _now.getFullYear() : _now.getFullYear() - 1;
+const SCHOOL_YEAR = process.env.SCHOOL_YEAR || `${_y}/${_y + 1}`;
+const SESSION = process.env.EXAM_SESSION || String(_y + 1);
 function examLabel(meta, level, type) {
   const lv = levelNames[level] || level;
   const t = TERM[meta.term] ? ` الفصل ${TERM[meta.term]}` : '';
