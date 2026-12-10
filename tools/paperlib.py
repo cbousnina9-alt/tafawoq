@@ -1,4 +1,4 @@
-import json, os
+import json, os, re
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'papers')
 
 def ar(p):
@@ -37,3 +37,13 @@ def box(paras, ltr=False):
 
 OL = lambda items: '<ol>\n' + '\n'.join(f'<li>{i}</li>' for i in items) + '\n</ol>'
 
+
+_N = r'\d{1,3}(?:[  ]\d{3})+(?:[.,]\d+)?|\d+(?:[.,]\d+)?'
+_T = rf'(?:(?:{_N})(?: ?%)?|\.{{4,}})'
+_RUN = re.compile(rf'(?:{_T}(?:\s*(?:[+−×÷=<>]|&lt;|&gt;)\s*{_T})+|\d+ \.{{4,}} \d+(?: \+ \d+)?|\d{{1,3}}(?:[  ]\d{{3}})+)')
+
+def ltr_math(html):
+    """Wraps plain-text calculations (25 + 13 = 38, 47 < 74, 2 000 000) in <span dir="ltr"> so that they read left to
+    right inside Arabic text. Leaves tags and $...$ formulas untouched. Use on Arabic papers only."""
+    return ''.join(p if p[:1] in '<$' else _RUN.sub(lambda m: f'<span dir="ltr">{m.group()}</span>', p)
+                   for p in re.split(r'(<[^>]*>|\$[^$]*\$)', html) if p)

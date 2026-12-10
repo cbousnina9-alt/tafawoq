@@ -60,6 +60,8 @@ paper('4am/math/exam/t1-7.html',
 
 - `lang='fr'` or `lang='en'` for French/English papers; the text box then uses `box([...], ltr=True)`.
 - Titles follow the pattern «اختبار/فرض الفصل الأول في <المادة> (النموذج N) — <المستوى>».
+- Calculations typed as plain text in Arabic papers (`56 − 14 = 42`, `2 000 000 دج`) display in reverse order unless
+  they are isolated: use `$...$`, or pass the HTML through `ltr_math()` from `tools/paperlib.py`.
 - Content must be original, accurate and consistent with the Algerian programme for that level and term.
   Double-check every calculation and every historical date. Quote only Qur'an verses or poetry published before
   1929; no copyrighted texts.
