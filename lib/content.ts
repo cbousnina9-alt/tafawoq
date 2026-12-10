@@ -24,7 +24,12 @@ export type Resource = {
   title?: Partial<Record<Locale, string>>;
   description?: Partial<Record<Locale, string>>;
   stream?: string;
+  words?: number;
 };
+
+// المواضيع القصيرة جدًا (أقل من 100 كلمة مع الحل) لا تُفهرس حتى تُثرى بتمارين إضافية
+export const THIN_WORDS = 100;
+export const isThin = (r: Resource) => typeof r.words === 'number' && r.words < THIN_WORDS;
 
 export const resources = resourcesJson as unknown as Resource[];
 
@@ -135,6 +140,11 @@ export function articles(): Article[] {
 }
 
 export const articlesOf = (l: Locale, category?: string) => articles().filter((a) => a.lang === l && (!category || a.category === category));
+// صفحة القسم تُفهرس إذا جمعت 3 مقالات على الأقل، ولم تكن نسخة شبه مطابقة لصفحة كل المقالات (80% منها فأكثر)
+export const categoryIndexable = (l: Locale, category: string) => {
+  const n = articlesOf(l, category).length;
+  return n >= 3 && n < 0.8 * articlesOf(l).length;
+};
 
 // ---------- فهرس البحث ----------
 export function searchIndex(l: Locale) {

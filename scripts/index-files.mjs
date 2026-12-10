@@ -77,6 +77,13 @@ for (const level of dirs(FILES)) {
         let paperMeta = null;
         const rendered = path.join(ROOT, 'content', 'rendered', level, subject, `${slug}.json`);
         if (fs.existsSync(rendered)) paperMeta = JSON.parse(fs.readFileSync(rendered, 'utf8')).meta;
+        // عدد كلمات الموضوع والحل (من المصدر): يُستعمل لمنع فهرسة المواضيع القصيرة جدًا حتى تُثرى
+        let words;
+        const src = path.join(ROOT, 'content', 'papers', level, subject, type, `${base}.html`);
+        if (fs.existsSync(src)) {
+          const txt = fs.readFileSync(src, 'utf8').replace(/<!--[\s\S]*?-->/g, ' ').replace(/\\[a-zA-Z]+/g, ' ').replace(/<[^>]+>/g, ' ');
+          words = (txt.match(/[\p{L}\p{N}]+/gu) || []).length;
+        }
         const fromPaper = paperMeta
           ? {
               html: true,
@@ -101,6 +108,7 @@ for (const level of dirs(FILES)) {
           size,
           pages,
           added: prev?.added || today,
+          words,
           ...fromPaper,
           ...(extra[id] || {}),
         });

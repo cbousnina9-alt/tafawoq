@@ -17,6 +17,31 @@ Algerian exam papers (فروض واختبارات) with full worked solutions, f
 - Primary (`1ap`–`5ap`): each paper totals **10**.
 - Middle and secondary: each paper totals **20**.
 - Every exercise's points must equal the sum of its solution's `data-pts` values (`"3×1"` style is allowed).
+- Every solution must carry a marking scheme (`data-pts` on each answer). Older papers without one are upgraded
+  over time.
+
+## Thin papers (not indexed)
+
+A paper with fewer than **100 words** (questions + solution, counted by `scripts/index-files.mjs` into
+`content/resources.json` as `words`) is automatically `noindex` and left out of the sitemap (`isThin` in
+`lib/content.ts`). List them with:
+
+```bash
+python3 -c "import json;[print(r['words'],r['id']) for r in sorted(json.load(open('content/resources.json')),key=lambda r:r.get('words',999)) if r.get('words',999)<100]"
+```
+
+To enrich one: keep the same file and topic, add a meaningful exercise (or deepen the existing ones), keep the total
+(10 in primary), rebalance `pts`/`data-total`/`data-pts`, and aim for at least 120 words. Never pad with filler.
+
+## Subject-page guides
+
+`lib/subject-guides-by-level.json` holds one paragraph per `level:subject`, specific to that level and built on the
+topics actually published there. When a new subject page appears, add its paragraph (60–100 words, no sentence shared
+with other levels).
+
+## School year on PDFs
+
+`scripts/build-papers.mjs` computes the school year (September to August) and the BEM/BAC session automatically.
 
 ## How to write
 

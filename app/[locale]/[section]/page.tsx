@@ -6,7 +6,7 @@ import SubjectIcon from '@/components/SubjectIcon';
 import ResourceList from '@/components/ResourceList';
 import { Breadcrumbs, JsonLd } from '@/components/Seo';
 import { categories, categoryIds, levelById, levels, stages, stageIds, subjects, type StageId } from '@/lib/catalog';
-import { articlesOf, countOf, resourcesOf } from '@/lib/content';
+import { articlesOf, categoryIndexable, countOf, resourcesOf } from '@/lib/content';
 import { t } from '@/lib/i18n';
 import { levelSeo, stageGuide, stageSeo } from '@/lib/seo';
 import { levelGuide } from '@/lib/guides';
@@ -44,8 +44,8 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   }
   if (section === 'library') return { title: libraryText[locale].h1, description: libraryText[locale].desc, alternates: alternates(locale, '/library', locales.filter((x) => articlesOf(x).length > 0)), robots: articlesOf(locale).length > 0 ? { index: true, follow: true } : { index: false, follow: true } };
   const c = categories[section];
-  // صفحة القسم لا تُفهرس إلا إذا جمعت 3 مقالات على الأقل (أقل من ذلك صفحة رقيقة)
-  const has = articlesOf(locale, section).length >= 3;
+  // صفحة القسم لا تُفهرس إلا إذا جمعت 3 مقالات على الأقل ولم تكن مطابقة تقريبًا لصفحة كل المقالات
+  const has = categoryIndexable(locale, section);
   return { title: c.name[locale], description: c.desc[locale], alternates: alternates(locale, `/${section}`, locales.filter((x) => articlesOf(x, section).length > 0)), robots: has ? { index: true, follow: true } : { index: false, follow: true } };
 }
 

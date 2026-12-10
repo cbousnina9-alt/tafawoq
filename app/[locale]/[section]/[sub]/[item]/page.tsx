@@ -11,7 +11,7 @@ import { shortTitle, toRows } from '@/components/ResourceList';
 import SubjectIcon from '@/components/SubjectIcon';
 import { Breadcrumbs, JsonLd } from '@/components/Seo';
 import { levelById, subjects, trimesters, types } from '@/lib/catalog';
-import { findResource, formatSize, renderedOf, resourceDescription, resources, resourcesOf, resourceTitle } from '@/lib/content';
+import { findResource, formatSize, isThin, renderedOf, resourceDescription, resources, resourcesOf, resourceTitle } from '@/lib/content';
 import { t } from '@/lib/i18n';
 import { abs, alternates, site, type Locale, robotsFor } from '@/lib/site';
 
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
     title,
     description: resourceDescription(locale, r),
     alternates: alternates(locale, `/${section}/${sub}/${item}`),
-    robots: robotsFor(locale, !r.sample),
+    robots: robotsFor(locale, !r.sample && !isThin(r)),
     openGraph: { title, description: resourceDescription(locale, r), type: 'article' , siteName: 'تفوّق', images: [{ url: '/og-tafawoq.png', width: 1200, height: 630 }] },
   };
 }

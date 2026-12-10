@@ -3,6 +3,7 @@
 //  المحتوى مبني على محاور المواضيع المنشورة فعلًا في كل مستوى.
 // ============================================================
 import type { Level } from './catalog';
+import byLevel from './subject-guides-by-level.json';
 
 export type Guide = { h2: string; paras: string[] };
 
@@ -247,6 +248,7 @@ export const subjectGuide: Record<string, string> = {
     'يُقترح في الفلسفة عادة موضوعان للمقالة ونص للتحليل، يختار المترشح واحدًا منها. تعلّم الطرق الثلاث (الجدلية، المقارنة، الاستقصاء) وطبّقها على كل درس، واحفظ لكل مشكلة موقفين بحججهما وأمثلتهما ونقدهما، ثم تدرّب على كتابة مقالة كاملة في الوقت المحدد.',
 };
 
+// دليل خاص بكل مستوى ومادة (مبني على محاور المواضيع المنشورة فعلًا)، وإلا دليل المرحلة
 export function subjectGuideFor(lv: Level, subject: string): string | undefined {
-  return subjectGuide[`${guideGroup(lv)}:${subject}`];
+  return (byLevel as Record<string, string>)[`${lv.id}:${subject}`] ?? subjectGuide[`${guideGroup(lv)}:${subject}`];
 }
