@@ -1,5 +1,49 @@
 [
  {
+  "id": "3as/physics/test-t1-5",
+  "slug": "test-t1-5",
+  "level": "3as",
+  "subject": "physics",
+  "type": "test",
+  "trimester": 1,
+  "n": 5,
+  "file": "/files/3as/physics/test/t1-5.pdf",
+  "solution": "/files/3as/physics/test/t1-5-sol.pdf",
+  "size": 82392,
+  "pages": 1,
+  "added": "2026-12-12",
+  "words": 706,
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في العلوم الفيزيائية (النموذج 5) — السنة الثالثة ثانوي مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في العلوم الفيزيائية (النموذج 5) — السنة الثالثة ثانوي (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: ثنائي القطب RL: إقامة التيار، المعادلة التفاضلية وحلها، ثابت الزمن τ = L/(R + r) وتعيينه بيانيًا، انقطاع التيار في الوشيعة وفرط التوتر، الطاقة المخزنة في الوشيعة وتبديدها بفعل جول. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "4am/informatics/exam-t1-5",
+  "slug": "exam-t1-5",
+  "level": "4am",
+  "subject": "informatics",
+  "type": "exam",
+  "trimester": 1,
+  "n": 5,
+  "file": "/files/4am/informatics/exam/t1-5.pdf",
+  "solution": "/files/4am/informatics/exam/t1-5-sol.pdf",
+  "size": 87985,
+  "pages": 2,
+  "added": "2026-12-12",
+  "words": 604,
+  "html": true,
+  "title": {
+   "ar": "اختبار الفصل الأول في الإعلام الآلي (النموذج 5) — السنة الرابعة متوسط مع الحل"
+  },
+  "description": {
+   "ar": "اختبار الفصل الأول في الإعلام الآلي (النموذج 5) — السنة الرابعة متوسط (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: المجدول: الدالة SOMME.SI (SUMIF) لميزانية عائلية، حساب النسب المئوية بمرجع مطلق، الدالة SI المتداخلة لتصنيف القيم، النسخ الاحتياطي للملفات ووحدات سعة التخزين. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
   "id": "3as/english/exam-t1-5",
   "slug": "exam-t1-5",
   "level": "3as",
@@ -4475,10 +4519,10 @@
   "n": 2,
   "file": "/files/3ap/civic/test/t1-2.pdf",
   "solution": "/files/3ap/civic/test/t1-2-sol.pdf",
-  "size": 71182,
+  "size": 75288,
   "pages": 1,
   "added": "2026-11-05",
-  "words": 86,
+  "words": 155,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في التربية المدنية (النموذج 2) — السنة الثالثة ابتدائي مع الحل"
@@ -4563,10 +4607,10 @@
   "n": 2,
   "file": "/files/3ap/geography/test/t1-2.pdf",
   "solution": "/files/3ap/geography/test/t1-2-sol.pdf",
-  "size": 71353,
+  "size": 82747,
   "pages": 1,
   "added": "2026-11-05",
-  "words": 83,
+  "words": 172,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في الجغرافيا (النموذج 2) — السنة الثالثة ابتدائي مع الحل"
@@ -4783,10 +4827,10 @@
   "n": 2,
   "file": "/files/4ap/english/test/t1-2.pdf",
   "solution": "/files/4ap/english/test/t1-2-sol.pdf",
-  "size": 67473,
+  "size": 79598,
   "pages": 1,
   "added": "2026-11-04",
-  "words": 82,
+  "words": 183,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في اللغة الإنجليزية (النموذج 2) — السنة الرابعة ابتدائي مع الحل"
@@ -6323,10 +6367,10 @@
   "n": 6,
   "file": "/files/0ap/scientific/exercises/t1-6.pdf",
   "solution": "/files/0ap/scientific/exercises/t1-6-sol.pdf",
-  "size": 120583,
-  "pages": 1,
+  "size": 137549,
+  "pages": 2,
   "added": "2026-10-31",
-  "words": 81,
+  "words": 233,
   "html": true,
   "title": {
    "ar": "تمارين الفصل الأول في التربية العلمية للقسم التحضيري (النموذج 6) — القسم التحضيري مع الحل"
@@ -10241,10 +10285,10 @@
   "n": 1,
   "file": "/files/3ap/history/exam/t1-1.pdf",
   "solution": "/files/3ap/history/exam/t1-1-sol.pdf",
-  "size": 72137,
+  "size": 76265,
   "pages": 1,
   "added": "2026-10-30",
-  "words": 84,
+  "words": 175,
   "html": true,
   "title": {
    "ar": "اختبار الفصل الأول في التاريخ — السنة الثالثة ابتدائي مع الحل"
@@ -11385,10 +11429,10 @@
   "n": 1,
   "file": "/files/4ap/geography/exam/t1-1.pdf",
   "solution": "/files/4ap/geography/exam/t1-1-sol.pdf",
-  "size": 69369,
+  "size": 71645,
   "pages": 1,
   "added": "2026-10-29",
-  "words": 84,
+  "words": 133,
   "html": true,
   "title": {
    "ar": "اختبار الفصل الأول في الجغرافيا — السنة الرابعة ابتدائي مع الحل"
