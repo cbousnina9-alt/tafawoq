@@ -1,5 +1,49 @@
 [
  {
+  "id": "3as/science/test-t1-5",
+  "slug": "test-t1-5",
+  "level": "3as",
+  "subject": "science",
+  "type": "test",
+  "trimester": 1,
+  "n": 5,
+  "file": "/files/3as/science/test/t1-5.pdf",
+  "solution": "/files/3as/science/test/t1-5-sol.pdf",
+  "size": 92062,
+  "pages": 2,
+  "added": "2026-12-14",
+  "words": 848,
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في علوم الطبيعة والحياة — السنة الثالثة ثانوي علوم تجريبية (النموذج 5) مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في علوم الطبيعة والحياة — السنة الثالثة ثانوي علوم تجريبية (النموذج 5) (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: الذات واللاذات: جزيئات CMH (HLA)، رفض الطعوم والذاكرة المناعية، دور الغدة السعترية في نضج اللمفاويات T، احتمال التوافق النسيجي بين الإخوة، التعرف المزدوج وآلية تدخل اللمفاويات LTc، دور LT4 والأنترلوكين 2. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "4am/french/test-t1-4",
+  "slug": "test-t1-4",
+  "level": "4am",
+  "subject": "french",
+  "type": "test",
+  "trimester": 1,
+  "n": 4,
+  "file": "/files/4am/french/test/t1-4.pdf",
+  "solution": "/files/4am/french/test/t1-4-sol.pdf",
+  "size": 95011,
+  "pages": 2,
+  "added": "2026-12-14",
+  "words": 573,
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في اللغة الفرنسية (النموذج 4) — السنة الرابعة متوسط مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في اللغة الفرنسية (النموذج 4) — السنة الرابعة متوسط (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: texte argumentatif: Trier ses déchets، thèse, arguments, concession et réfutation، les articulateurs d'énumération، la phrase hypothétique: si + présent, futur، la voix passive، production: convaincre ses camarades d'utiliser les poubelles de tri. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
   "id": "3as/arabic/test-t1-5",
   "slug": "test-t1-5",
   "level": "3as",
@@ -4959,10 +5003,10 @@
   "n": 2,
   "file": "/files/4ap/history/test/t1-2.pdf",
   "solution": "/files/4ap/history/test/t1-2-sol.pdf",
-  "size": 71918,
+  "size": 79553,
   "pages": 1,
   "added": "2026-11-04",
-  "words": 91,
+  "words": 181,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في التاريخ (النموذج 2) — السنة الرابعة ابتدائي مع الحل"
@@ -5113,10 +5157,10 @@
   "n": 3,
   "file": "/files/1ap/civic/test/t1-3.pdf",
   "solution": "/files/1ap/civic/test/t1-3-sol.pdf",
-  "size": 76156,
+  "size": 78968,
   "pages": 1,
   "added": "2026-11-03",
-  "words": 90,
+  "words": 179,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في التربية المدنية (النموذج 3) — السنة الأولى ابتدائي مع الحل"
@@ -6213,10 +6257,10 @@
   "n": 5,
   "file": "/files/0ap/islamic/exercises/t1-5.pdf",
   "solution": "/files/0ap/islamic/exercises/t1-5-sol.pdf",
-  "size": 78298,
+  "size": 82345,
   "pages": 1,
   "added": "2026-10-31",
-  "words": 90,
+  "words": 154,
   "html": true,
   "title": {
    "ar": "تمارين الفصل الأول في التربية الإسلامية للقسم التحضيري (النموذج 5) — القسم التحضيري مع الحل"
@@ -13987,10 +14031,10 @@
   "n": 1,
   "file": "/files/3ap/geography/test/t1-1.pdf",
   "solution": "/files/3ap/geography/test/t1-1-sol.pdf",
-  "size": 72614,
-  "pages": 1,
+  "size": 79573,
+  "pages": 2,
   "added": "2026-10-28",
-  "words": 89,
+  "words": 216,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في الجغرافيا — السنة الثالثة ابتدائي مع الحل"
@@ -16231,10 +16275,10 @@
   "n": 1,
   "file": "/files/4ap/geography/test/t1-1.pdf",
   "solution": "/files/4ap/geography/test/t1-1-sol.pdf",
-  "size": 70890,
+  "size": 80792,
   "pages": 1,
   "added": "2026-10-28",
-  "words": 89,
+  "words": 203,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في الجغرافيا — السنة الرابعة ابتدائي مع الحل"
@@ -19372,10 +19416,10 @@
   "n": 1,
   "file": "/files/4ap/math/test/t1-1.pdf",
   "solution": "/files/4ap/math/test/t1-1-sol.pdf",
-  "size": 74467,
+  "size": 80027,
   "pages": 1,
   "added": "2026-10-27",
-  "words": 91,
+  "words": 200,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في الرياضيات — السنة الرابعة ابتدائي مع الحل"
