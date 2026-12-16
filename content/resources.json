@@ -1,5 +1,49 @@
 [
  {
+  "id": "3as/physics/exam-t2-1",
+  "slug": "exam-t2-1",
+  "level": "3as",
+  "subject": "physics",
+  "type": "exam",
+  "trimester": 2,
+  "n": 1,
+  "file": "/files/3as/physics/exam/t2-1.pdf",
+  "solution": "/files/3as/physics/exam/t2-1-sol.pdf",
+  "size": 100729,
+  "pages": 2,
+  "added": "2026-12-16",
+  "words": 836,
+  "html": true,
+  "title": {
+   "ar": "اختبار الفصل الثاني في العلوم الفيزيائية (النموذج 1) — السنة الثالثة ثانوي مع الحل"
+  },
+  "description": {
+   "ar": "اختبار الفصل الثاني في العلوم الفيزيائية (النموذج 1) — السنة الثالثة ثانوي (المدة: ساعتان). موضوع مقترح مع الحل المفصل يتناول: القانون الثاني لنيوتن، حركة جسم صلب على مستوٍ مائل بوجود احتكاك، استغلال مخطط السرعة v = f(t)، حركة قمر اصطناعي دائرية منتظمة في المرجع المركزي الأرضي، القانون الثالث لكبلر والقمر الاصطناعي المستقر أرضيًا. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "4am/english/exam-t1-5",
+  "slug": "exam-t1-5",
+  "level": "4am",
+  "subject": "english",
+  "type": "exam",
+  "trimester": 1,
+  "n": 5,
+  "file": "/files/4am/english/exam/t1-5.pdf",
+  "solution": "/files/4am/english/exam/t1-5-sol.pdf",
+  "size": 93472,
+  "pages": 2,
+  "added": "2026-12-16",
+  "words": 648,
+  "html": true,
+  "title": {
+   "ar": "اختبار الفصل الأول في اللغة الإنجليزية (النموذج 5) — السنة الرابعة متوسط مع الحل"
+  },
+  "description": {
+   "ar": "اختبار الفصل الأول في اللغة الإنجليزية (النموذج 5) للسنة الرابعة متوسط (المدة: ساعتان). موضوع مقترح مع الحل المفصل يتناول: reading: My grandmother's childhood، used to / didn't use to for past habits، comparative adjectives، asking questions about places، syllables، written expression: life in the past and today. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
   "id": "3as/math/test-t2-1",
   "slug": "test-t2-1",
   "level": "3as",
@@ -3177,16 +3221,16 @@
   "n": 3,
   "file": "/files/3ap/scientific/test/t1-3.pdf",
   "solution": "/files/3ap/scientific/test/t1-3-sol.pdf",
-  "size": 74590,
+  "size": 79412,
   "pages": 1,
   "added": "2026-11-13",
-  "words": 97,
+  "words": 246,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في التربية العلمية والتكنولوجية (النموذج 3) — السنة الثالثة ابتدائي مع الحل"
   },
   "description": {
-   "ar": "فرض الفصل الأول في التربية العلمية والتكنولوجية (النموذج 3) للسنة الثالثة ابتدائي (المدة: 30 دقيقة). موضوع مقترح مع الحل المفصل يتناول: أجزاء النبتة، حاجات النبات: الماء والضوء، وضعية: نبتة ذابلة. للمعاينة والتحميل المجاني PDF."
+   "ar": "فرض الفصل الأول في التربية العلمية والتكنولوجية (النموذج 3) للسنة الثالثة ابتدائي (المدة: 30 دقيقة). موضوع مقترح مع الحل المفصل يتناول: أجزاء النبتة، حاجات النبات: الماء والضوء، تجربة: نبتات فول في ظروف مختلفة، وضعية: نبتة ذابلة. للمعاينة والتحميل المجاني PDF."
   }
  },
  {
@@ -5179,10 +5223,10 @@
   "n": 3,
   "file": "/files/1ap/civic/exam/t1-3.pdf",
   "solution": "/files/1ap/civic/exam/t1-3-sol.pdf",
-  "size": 72518,
-  "pages": 1,
+  "size": 82164,
+  "pages": 2,
   "added": "2026-11-03",
-  "words": 97,
+  "words": 183,
   "html": true,
   "title": {
    "ar": "اختبار الفصل الأول في التربية المدنية (النموذج 3) — السنة الأولى ابتدائي مع الحل"
@@ -6433,10 +6477,10 @@
   "n": 3,
   "file": "/files/0ap/scientific/exercises/t1-3.pdf",
   "solution": "/files/0ap/scientific/exercises/t1-3-sol.pdf",
-  "size": 103471,
-  "pages": 1,
+  "size": 120893,
+  "pages": 2,
   "added": "2026-10-31",
-  "words": 98,
+  "words": 186,
   "html": true,
   "title": {
    "ar": "تمارين الفصل الأول في التربية العلمية للقسم التحضيري (النموذج 3) — القسم التحضيري مع الحل"
@@ -7269,10 +7313,10 @@
   "n": 3,
   "file": "/files/1ap/scientific/test/t1-3.pdf",
   "solution": "/files/1ap/scientific/test/t1-3-sol.pdf",
-  "size": 93233,
-  "pages": 1,
+  "size": 99531,
+  "pages": 2,
   "added": "2026-10-31",
-  "words": 98,
+  "words": 149,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في التربية العلمية والتكنولوجية (النموذج 3) — السنة الأولى ابتدائي مع الحل"
@@ -10439,10 +10483,10 @@
   "n": 1,
   "file": "/files/4ap/civic/exam/t1-1.pdf",
   "solution": "/files/4ap/civic/exam/t1-1-sol.pdf",
-  "size": 73542,
+  "size": 80289,
   "pages": 1,
   "added": "2026-10-30",
-  "words": 97,
+  "words": 177,
   "html": true,
   "title": {
    "ar": "اختبار الفصل الأول في التربية المدنية — السنة الرابعة ابتدائي مع الحل"
@@ -11495,10 +11539,10 @@
   "n": 1,
   "file": "/files/3ap/scientific/exam/t1-1.pdf",
   "solution": "/files/3ap/scientific/exam/t1-1-sol.pdf",
-  "size": 72656,
-  "pages": 1,
+  "size": 79863,
+  "pages": 2,
   "added": "2026-10-29",
-  "words": 97,
+  "words": 180,
   "html": true,
   "title": {
    "ar": "اختبار الفصل الأول في التربية العلمية والتكنولوجية — السنة الثالثة ابتدائي مع الحل"
