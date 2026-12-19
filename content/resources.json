@@ -1,5 +1,49 @@
 [
  {
+  "id": "3as/english/exam-t2-1",
+  "slug": "exam-t2-1",
+  "level": "3as",
+  "subject": "english",
+  "type": "exam",
+  "trimester": 2,
+  "n": 1,
+  "file": "/files/3as/english/exam/t2-1.pdf",
+  "solution": "/files/3as/english/exam/t2-1-sol.pdf",
+  "size": 100862,
+  "pages": 3,
+  "added": "2026-12-19",
+  "words": 921,
+  "html": true,
+  "title": {
+   "ar": "اختبار الفصل الثاني في اللغة الإنجليزية (النموذج 1) — السنة الثالثة ثانوي مع الحل"
+  },
+  "description": {
+   "ar": "اختبار الفصل الثاني في اللغة الإنجليزية (النموذج 1) — السنة الثالثة ثانوي (المدة: ساعتان ونصف). موضوع مقترح مع الحل المفصل يتناول: reading: Advertising, consumers and safety — informing or manipulating?، comprehension and reference، word formation: verb, noun, adjective، unless = if … not، reported speech، pronunciation of final -s، linking words: because, such as, as a result, however، written expression: advice to young consumers. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "4am/arabic/exam-t2-1",
+  "slug": "exam-t2-1",
+  "level": "4am",
+  "subject": "arabic",
+  "type": "exam",
+  "trimester": 2,
+  "n": 1,
+  "file": "/files/4am/arabic/exam/t2-1.pdf",
+  "solution": "/files/4am/arabic/exam/t2-1-sol.pdf",
+  "size": 99927,
+  "pages": 2,
+  "added": "2026-12-19",
+  "words": 801,
+  "html": true,
+  "title": {
+   "ar": "اختبار الفصل الثاني في اللغة العربية (النموذج 1) — السنة الرابعة متوسط مع الحل"
+  },
+  "description": {
+   "ar": "اختبار الفصل الثاني في اللغة العربية (النموذج 1) — السنة الرابعة متوسط (المدة: ساعتان). موضوع مقترح مع الحل المفصل يتناول: فهم نص: السلامة المرورية، النمط الحجاجي ومؤشراته، الجملة الواقعة خبرًا ونعتًا وجملة الصلة، أسلوب التحذير وأسلوب الإغراء، إعراب الحال وخبر يكون، الاستعارة المكنية والتشبيه البليغ، الوضعية الإدماجية: حملة للوقاية من حوادث المرور. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
   "id": "3as/economics/exam-t1-6",
   "slug": "exam-t1-6",
   "level": "3as",
@@ -18111,7 +18155,7 @@
   "size": 101570,
   "pages": 2,
   "added": "2026-10-27",
-  "words": 349,
+  "words": 391,
   "html": true,
   "title": {
    "ar": "اختبار الفصل الأول في الرياضيات — السنة الأولى متوسط مع الحل"
@@ -18155,7 +18199,7 @@
   "size": 89215,
   "pages": 1,
   "added": "2026-10-27",
-  "words": 285,
+  "words": 298,
   "html": true,
   "title": {
    "ar": "اختبار الفصل الأول في العلوم الفيزيائية والتكنولوجيا — السنة الأولى متوسط مع الحل"
@@ -18500,10 +18544,10 @@
   "n": 1,
   "file": "/files/2am/math/exam/t1-1.pdf",
   "solution": "/files/2am/math/exam/t1-1-sol.pdf",
-  "size": 100665,
+  "size": 100904,
   "pages": 2,
   "added": "2026-10-27",
-  "words": 273,
+  "words": 308,
   "html": true,
   "title": {
    "ar": "اختبار الفصل الأول في الرياضيات — السنة الثانية متوسط مع الحل"
@@ -18547,7 +18591,7 @@
   "size": 84694,
   "pages": 1,
   "added": "2026-10-27",
-  "words": 288,
+  "words": 300,
   "html": true,
   "title": {
    "ar": "اختبار الفصل الأول في العلوم الفيزيائية والتكنولوجيا — السنة الثانية متوسط مع الحل"
