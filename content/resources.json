@@ -1,5 +1,49 @@
 [
  {
+  "id": "3as/french/exam-t2-1",
+  "slug": "exam-t2-1",
+  "level": "3as",
+  "subject": "french",
+  "type": "exam",
+  "trimester": 2,
+  "n": 1,
+  "file": "/files/3as/french/exam/t2-1.pdf",
+  "solution": "/files/3as/french/exam/t2-1-sol.pdf",
+  "size": 105253,
+  "pages": 2,
+  "added": "2026-12-22",
+  "words": 954,
+  "html": true,
+  "title": {
+   "ar": "اختبار الفصل الثاني في اللغة الفرنسية (النموذج 1) — السنة الثالثة ثانوي مع الحل"
+  },
+  "description": {
+   "ar": "اختبار الفصل الثاني في اللغة الفرنسية (النموذج 1) — السنة الثالثة ثانوي (المدة: ساعتان). موضوع مقترح مع الحل المفصل يتناول: le débat d'idées: plaidoyer pour la lecture، thèse défendue et thèse rejetée، les articulateurs d'addition، la concession et la réfutation، la question oratoire، l'hypothèse avec si + imparfait / si + présent، production: rédiger un plaidoyer. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
+  "id": "4am/informatics/test-t1-5",
+  "slug": "test-t1-5",
+  "level": "4am",
+  "subject": "informatics",
+  "type": "test",
+  "trimester": 1,
+  "n": 5,
+  "file": "/files/4am/informatics/test/t1-5.pdf",
+  "solution": "/files/4am/informatics/test/t1-5-sol.pdf",
+  "size": 98483,
+  "pages": 2,
+  "added": "2026-12-22",
+  "words": 674,
+  "html": true,
+  "title": {
+   "ar": "فرض الفصل الأول في الإعلام الآلي (النموذج 5) — السنة الرابعة متوسط مع الحل"
+  },
+  "description": {
+   "ar": "فرض الفصل الأول في الإعلام الآلي (النموذج 5) — السنة الرابعة متوسط (المدة: ساعة). موضوع مقترح مع الحل المفصل يتناول: المجدول: الدالتان ET و OU داخل الدالة SI، الدالة ARRONDI لتدوير المعدلات، المخطط الدائري: النسبة المئوية وزاوية القطاع، التصيد الاحتيالي وحماية المعطيات الشخصية. للمعاينة والتحميل المجاني PDF."
+  }
+ },
+ {
   "id": "3as/law/exam-t1-6",
   "slug": "exam-t1-6",
   "level": "3as",
@@ -18265,7 +18309,7 @@
   "size": 74830,
   "pages": 1,
   "added": "2026-10-27",
-  "words": 130,
+  "words": 222,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في الرياضيات — السنة الأولى متوسط مع الحل"
@@ -18853,7 +18897,7 @@
   "size": 83671,
   "pages": 1,
   "added": "2026-10-27",
-  "words": 172,
+  "words": 218,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في العلوم الفيزيائية — شعبة علوم تجريبية — السنة الثانية ثانوي مع الحل"
@@ -19261,7 +19305,7 @@
   "size": 83650,
   "pages": 1,
   "added": "2026-10-27",
-  "words": 161,
+  "words": 238,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في الرياضيات — شعبة علوم تجريبية — السنة الثالثة ثانوي مع الحل"
@@ -19305,7 +19349,7 @@
   "size": 86180,
   "pages": 1,
   "added": "2026-10-27",
-  "words": 175,
+  "words": 226,
   "html": true,
   "title": {
    "ar": "فرض الفصل الأول في العلوم الفيزيائية — شعبة علوم تجريبية — السنة الثالثة ثانوي مع الحل"

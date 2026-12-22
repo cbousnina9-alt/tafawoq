@@ -19,21 +19,19 @@ $$\lim_{x \to +\infty} \frac{3x^2 - x + 1}{x^2 + 2} \qquad \lim_{x \to 2} \frac{
 </section>
 
 <section class="solution">
-<div class="ex">
+<div class="ex" data-total="9">
 <h2>حل التمرين الأول</h2>
-<ol>
-<li>$\lim\limits_{x \to +\infty} \dfrac{3x^2}{x^2} = 3$</li>
-<li>حالة $\dfrac{0}{0}$: $\dfrac{(x - 2)(x + 2)}{x - 2} = x + 2$ ، إذن النهاية <b>$4$</b>.</li>
-<li>حالة $\infty - \infty$: نضرب في المرافق:
-$$\sqrt{x + 1} - \sqrt{x} = \frac{(x + 1) - x}{\sqrt{x + 1} + \sqrt{x}} = \frac{1}{\sqrt{x + 1} + \sqrt{x}} \xrightarrow[x \to +\infty]{} 0$$</li>
-</ol>
+<p data-pts="3">1) عند $+\infty$ نهاية دالة ناطقة هي نهاية حاصل قسمة الحدين الأعلى درجة: $\lim\limits_{x \to +\infty} \dfrac{3x^2}{x^2} = 3$</p>
+<p data-pts="3">2) حالة عدم تعيين $\dfrac{0}{0}$: $\dfrac{x^2 - 4}{x - 2} = \dfrac{(x - 2)(x + 2)}{x - 2} = x + 2$ من أجل $x \neq 2$ ، إذن النهاية $2 + 2 = 4$.</p>
+<p data-pts="3">3) حالة $\infty - \infty$: نضرب في المرافق: $$\sqrt{x + 1} - \sqrt{x} = \frac{(x + 1) - x}{\sqrt{x + 1} + \sqrt{x}} = \frac{1}{\sqrt{x + 1} + \sqrt{x}} \xrightarrow[x \to +\infty]{} 0$$</p>
 </div>
-<div class="ex">
+<div class="ex" data-total="11">
 <h2>حل التمرين الثاني</h2>
-<ol>
-<li>$\lim\limits_{x \to 1^+} \dfrac{1}{x - 1} = +\infty$ إذن $\lim\limits_{x \to 1^+} f(x) = +\infty$: المستقيم $x = 1$ <b>مقارب عمودي</b>.</li>
-<li>$f(x) - (x + 1) = \dfrac{1}{x - 1} \xrightarrow[x \to +\infty]{} 0$ ، إذن $(\Delta)$ مقارب مائل.</li>
-<li>على $]1\,;+\infty[$: $\dfrac{1}{x - 1} &gt; 0$ ، إذن $(C_f)$ <b>فوق</b> $(\Delta)$.</li>
-</ol>
+<p data-pts="2">1) $\lim\limits_{x \to 1^+} (x - 1) = 0^+$ إذن $\lim\limits_{x \to 1^+} \dfrac{1}{x - 1} = +\infty$ ، و $\lim\limits_{x \to 1^+} (x + 1) = 2$ ، ومنه $\lim\limits_{x \to 1^+} f(x) = +\infty$.</p>
+<p data-pts="2">التفسير البياني: المستقيم ذو المعادلة $x = 1$ <b>مقارب عمودي</b> لـ $(C_f)$.</p>
+<p data-pts="2">2) $f(x) - (x + 1) = \dfrac{1}{x - 1}$</p>
+<p data-pts="2">$\lim\limits_{x \to +\infty} \dfrac{1}{x - 1} = 0$ ، إذن $(\Delta): y = x + 1$ مقارب مائل لـ $(C_f)$ بجوار $+\infty$.</p>
+<p data-pts="2">3) ندرس إشارة الفرق $f(x) - (x + 1) = \dfrac{1}{x - 1}$: على $]1\,;+\infty[$ لدينا $x - 1 &gt; 0$ إذن الفرق موجب تمامًا.</p>
+<p data-pts="1">النتيجة: $(C_f)$ يقع <b>فوق</b> $(\Delta)$ على $]1\,;+\infty[$.</p>
 </div>
 </section>
