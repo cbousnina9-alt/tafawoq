@@ -36,34 +36,30 @@
 </section>
 
 <section class="solution">
-<div class="ex">
+<div class="ex" data-total="7">
 <h2>حل التمرين الأول</h2>
-<ol>
-<li>$u_1 = \dfrac{1}{2} \times 2 + 3 = 4$ ، &nbsp; $u_2 = \dfrac{1}{2} \times 4 + 3 = 5$</li>
-<li>$v_{n+1} = u_{n+1} - 6 = \dfrac{1}{2}u_n + 3 - 6 = \dfrac{1}{2}u_n - 3 = \dfrac{1}{2}(u_n - 6) = \dfrac{1}{2}v_n$
-<br>إذن $(v_n)$ هندسية <b>أساسها $q = \dfrac{1}{2}$</b> وحدها الأول <b>$v_0 = u_0 - 6 = -4$</b>.</li>
-<li>$v_n = -4\left(\dfrac{1}{2}\right)^n$ ، &nbsp; $u_n = v_n + 6 = 6 - 4\left(\dfrac{1}{2}\right)^n$</li>
-<li>بما أن $0 &lt; \dfrac{1}{2} &lt; 1$ فإن $\lim\limits_{n \to +\infty}\left(\dfrac{1}{2}\right)^n = 0$، إذن <b class="ans">$\lim\limits_{n \to +\infty} u_n = 6$</b>.</li>
-<li>$S_n = v_0 \times \dfrac{1 - q^{n+1}}{1 - q} = -4 \times \dfrac{1 - \left(\frac{1}{2}\right)^{n+1}}{\frac{1}{2}} = -8\left(1 - \left(\dfrac{1}{2}\right)^{n+1}\right)$</li>
-</ol>
+<p data-pts="1">$u_1 = \dfrac{1}{2} \times 2 + 3 = 4$ ، &nbsp; $u_2 = \dfrac{1}{2} \times 4 + 3 = 5$</p>
+<p data-pts="1.5">$v_{n+1} = u_{n+1} - 6 = \dfrac{1}{2}u_n + 3 - 6 = \dfrac{1}{2}u_n - 3 = \dfrac{1}{2}(u_n - 6) = \dfrac{1}{2}v_n$</p>
+<p data-pts="0.5">إذن $(v_n)$ هندسية <b>أساسها $q = \dfrac{1}{2}$</b> وحدها الأول <b>$v_0 = u_0 - 6 = -4$</b>.</p>
+<p data-pts="1">$v_n = v_0 \times q^n = -4\left(\dfrac{1}{2}\right)^n$</p>
+<p data-pts="1">$u_n = v_n + 6 = 6 - 4\left(\dfrac{1}{2}\right)^n$ (تحقق: $u_0 = 6 - 4 = 2$ و $u_1 = 6 - 2 = 4$)</p>
+<p data-pts="1">بما أن $0 &lt; \dfrac{1}{2} &lt; 1$ فإن $\lim\limits_{n \to +\infty}\left(\dfrac{1}{2}\right)^n = 0$، إذن <b class="ans">$\lim\limits_{n \to +\infty} u_n = 6$</b>.</p>
+<p data-pts="1">$S_n = v_0 \times \dfrac{1 - q^{n+1}}{1 - q} = -4 \times \dfrac{1 - \left(\frac{1}{2}\right)^{n+1}}{\frac{1}{2}} = -8\left(1 - \left(\dfrac{1}{2}\right)^{n+1}\right)$ (عدد الحدود $n + 1$).</p>
 </div>
-<div class="ex">
+<div class="ex" data-total="7">
 <h2>حل التمرين الثاني</h2>
-<ol>
-<li>$\lim\limits_{x \to -1^+} (2x - 1) = -3$ و $\lim\limits_{x \to -1^+} (x + 1) = 0^+$ إذن $\lim\limits_{x \to -1^+} f(x) = -\infty$: المستقيم $x = -1$ <b>مقارب عمودي</b>.
-<br>$\lim\limits_{x \to +\infty} f(x) = \lim\limits_{x \to +\infty} \dfrac{2x}{x} = 2$: المستقيم $y = 2$ <b>مقارب أفقي</b> بجوار $+\infty$.</li>
-<li>$f'(x) = \dfrac{2(x+1) - 1 \times (2x - 1)}{(x+1)^2} = \dfrac{3}{(x+1)^2}$. بما أن $f'(x) &gt; 0$، الدالة $f$ <b>متزايدة تمامًا</b> على $]-1\,;+\infty[$.</li>
-<li>$f$ تتزايد من $-\infty$ (عند $-1^+$) إلى $2$ (عند $+\infty$).</li>
-<li>$f(0) = -1$ ، $f'(0) = 3$: &nbsp; $(T): y = f'(0)(x - 0) + f(0)$ أي <b class="ans">$y = 3x - 1$</b>.</li>
-</ol>
+<p data-pts="1.5">$\lim\limits_{x \to -1^+} (2x - 1) = -3$ و $\lim\limits_{x \to -1^+} (x + 1) = 0^+$ إذن $\lim\limits_{x \to -1^+} f(x) = -\infty$: المستقيم ذو المعادلة $x = -1$ <b>مقارب عمودي</b> لـ $(C_f)$.</p>
+<p data-pts="1.5">$\lim\limits_{x \to +\infty} f(x) = \lim\limits_{x \to +\infty} \dfrac{2x}{x} = 2$: المستقيم ذو المعادلة $y = 2$ <b>مقارب أفقي</b> بجوار $+\infty$.</p>
+<p data-pts="1.5">$f'(x) = \dfrac{2(x+1) - 1 \times (2x - 1)}{(x+1)^2} = \dfrac{3}{(x+1)^2}$ ، وبما أن $f'(x) &gt; 0$ فإن $f$ <b>متزايدة تمامًا</b> على $]-1\,;+\infty[$.</p>
+<p data-pts="1">جدول التغيرات: إشارة $f'(x)$ موجبة، و $f$ تتزايد من $-\infty$ (عند $-1^+$) إلى $2$ (عند $+\infty$).</p>
+<p data-pts="1.5">$f(0) = -1$ ، $f'(0) = 3$: &nbsp; $(T): y = f'(0)(x - 0) + f(0)$ أي <b class="ans">$y = 3x - 1$</b>.</p>
 </div>
-<div class="ex">
+<div class="ex" data-total="6">
 <h2>حل التمرين الثالث</h2>
-<ol>
-<li>$g'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$: موجبة على $]-\infty\,;-1[$ و $]1\,;+\infty[$، سالبة على $]-1\,;1[$.
-<br>$g$ متزايدة على $]-\infty\,;-1]$، متناقصة على $[-1\,;1]$، متزايدة على $[1\,;+\infty[$، مع $g(-1) = 3$ و $g(1) = -1$.</li>
-<li>$g$ مستمرة ومتزايدة تمامًا على $[1\,;2]$، و $g(1) = -1 &lt; 0$ ، $g(2) = 8 - 6 + 1 = 3 &gt; 0$. حسب <b>مبرهنة القيم المتوسطة</b>، المعادلة $g(x) = 0$ تقبل حلًا وحيدًا $\alpha \in\, ]1\,;2[$.</li>
-<li>$g(1{,}5) = 3{,}375 - 4{,}5 + 1 = -0{,}125 &lt; 0$ و $g(1{,}6) = 4{,}096 - 4{,}8 + 1 = 0{,}296 &gt; 0$، إذن $1{,}5 &lt; \alpha &lt; 1{,}6$.</li>
-</ol>
+<p data-pts="1">$g'(x) = 3x^2 - 3 = 3(x - 1)(x + 1)$: موجبة على $]-\infty\,;-1[$ و $]1\,;+\infty[$، سالبة على $]-1\,;1[$.</p>
+<p data-pts="1">$g(-1) = -1 + 3 + 1 = 3$ و $g(1) = 1 - 3 + 1 = -1$</p>
+<p data-pts="1">$g$ متزايدة على $]-\infty\,;-1]$، متناقصة على $[-1\,;1]$، متزايدة على $[1\,;+\infty[$، مع $\lim\limits_{x \to -\infty} g(x) = -\infty$ و $\lim\limits_{x \to +\infty} g(x) = +\infty$.</p>
+<p data-pts="1.5">$g$ مستمرة ومتزايدة تمامًا على $[1\,;2]$، و $g(1) = -1 &lt; 0$ ، $g(2) = 8 - 6 + 1 = 3 &gt; 0$. حسب <b>مبرهنة القيم المتوسطة</b>، المعادلة $g(x) = 0$ تقبل حلًا وحيدًا $\alpha \in\, ]1\,;2[$.</p>
+<p data-pts="1.5">$g(1{,}5) = 3{,}375 - 4{,}5 + 1 = -0{,}125 &lt; 0$ و $g(1{,}6) = 4{,}096 - 4{,}8 + 1 = 0{,}296 &gt; 0$، إذن $1{,}5 &lt; \alpha &lt; 1{,}6$.</p>
 </div>
 </section>
