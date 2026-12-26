@@ -47,50 +47,45 @@
 </section>
 
 <section class="solution">
-<div class="ex">
+<div class="ex" data-total="4">
 <h2>حل التمرين الأول</h2>
-<ol>
-<li>عدد السحبات: $C_7^2 = 21$</li>
-<li>$P(A) = \dfrac{C_4^2 + C_3^2}{21} = \dfrac{6 + 3}{21} = \dfrac{3}{7}$</li>
-<li>قيم $X$: $0$ ، $1$ ، $2$.
-<table class="grid">
-<tr><th>$x_i$</th><td>$0$</td><td>$1$</td><td>$2$</td></tr>
-<tr><th>$P(X = x_i)$</th><td>$\dfrac{C_3^2}{21} = \dfrac{1}{7}$</td><td>$\dfrac{C_4^1 C_3^1}{21} = \dfrac{4}{7}$</td><td>$\dfrac{C_4^2}{21} = \dfrac{2}{7}$</td></tr>
-</table>
-$$E(X) = 0 \times \frac{1}{7} + 1 \times \frac{4}{7} + 2 \times \frac{2}{7} = \frac{8}{7}$$</li>
-</ol>
+<p data-pts="0.5">السحب في آن واحد: عدد السحبات الممكنة هو عدد التوفيقات $C_7^2 = \dfrac{7 \times 6}{2} = 21$.</p>
+<p data-pts="1">كريتان حمراوان أو كريتان خضراوان: $P(A) = \dfrac{C_4^2 + C_3^2}{21} = \dfrac{6 + 3}{21} = \dfrac{3}{7}$</p>
+<p data-pts="0.5">القيم الممكنة لـ $X$: $0$ ، $1$ ، $2$.</p>
+<p data-pts="3×0.5">قانون الاحتمال: $P(X=0) = \dfrac{C_3^2}{21} = \dfrac{1}{7}$ ؛ $P(X=1) = \dfrac{C_4^1 C_3^1}{21} = \dfrac{12}{21} = \dfrac{4}{7}$ ؛ $P(X=2) = \dfrac{C_4^2}{21} = \dfrac{2}{7}$ (تحقق: $\dfrac{1 + 4 + 2}{7} = 1$).</p>
+<p data-pts="0.5">$E(X) = 0 \times \dfrac{1}{7} + 1 \times \dfrac{4}{7} + 2 \times \dfrac{2}{7} = \dfrac{8}{7}$</p>
 </div>
-<div class="ex">
+<div class="ex" data-total="4">
 <h2>حل التمرين الثاني</h2>
-<ol>
-<li>$\Delta = 4 - 16 = -12 = \left(2i\sqrt{3}\right)^2$، إذن $z_1 = 1 + i\sqrt{3}$ و $z_2 = 1 - i\sqrt{3}$.</li>
-<li>$|z_1| = \sqrt{1 + 3} = 2$، و $\cos\theta = \dfrac{1}{2}$ ، $\sin\theta = \dfrac{\sqrt{3}}{2}$ أي $\theta = \dfrac{\pi}{3}$. إذن <b class="ans">$z_1 = 2e^{i\frac{\pi}{3}}$</b>.</li>
-<li>$z_1^3 = 2^3 e^{i\pi} = 8 \times (-1) = -8$، عدد حقيقي.</li>
-<li>$OA = |z_1| = 2$ ، $OB = |\overline{z_1}| = 2$ ، $AB = |z_1 - \overline{z_1}| = |2i\sqrt{3}| = 2\sqrt{3}$.
-<br>$OA = OB$ إذن المثلث $OAB$ <b class="ans">متساوي الساقين رأسه $O$</b>، وزاويته $\widehat{AOB} = \dfrac{\pi}{3} - \left(-\dfrac{\pi}{3}\right) = \dfrac{2\pi}{3}$.</li>
-</ol>
+<p data-pts="1.25">$\Delta = (-2)^2 - 4 \times 4 = -12 = \left(2i\sqrt{3}\right)^2$، إذن $z_1 = \dfrac{2 + 2i\sqrt{3}}{2} = 1 + i\sqrt{3}$ و $z_2 = 1 - i\sqrt{3}$.</p>
+<p data-pts="1">$|z_1| = \sqrt{1 + 3} = 2$، و $\cos\theta = \dfrac{1}{2}$ ، $\sin\theta = \dfrac{\sqrt{3}}{2}$ أي $\theta = \dfrac{\pi}{3}$. إذن <b class="ans">$z_1 = 2e^{i\frac{\pi}{3}}$</b>.</p>
+<p data-pts="0.75">$z_1^3 = 2^3 e^{i\pi} = 8 \times (-1) = -8$، وهو عدد حقيقي.</p>
+<p data-pts="1">$OA = |z_1| = 2$ ، $OB = |\overline{z_1}| = 2$ ، $AB = |z_1 - \overline{z_1}| = |2i\sqrt{3}| = 2\sqrt{3}$. بما أن $OA = OB$ فالمثلث $OAB$ <b class="ans">متساوي الساقين رأسه $O$</b>، وزاويته $\widehat{AOB} = \dfrac{\pi}{3} - \left(-\dfrac{\pi}{3}\right) = \dfrac{2\pi}{3}$.</p>
 </div>
-<div class="ex">
+<div class="ex" data-total="5">
 <h2>حل التمرين الثالث</h2>
-<ol>
-<li>$u_1 = 2 \times 3 - 1 = 5$ ، &nbsp; $u_2 = 2 \times 5 - 1 = 9$</li>
-<li>$v_{n+1} = u_{n+1} - 1 = 2u_n - 2 = 2(u_n - 1) = 2v_n$: هندسية أساسها $2$ وحدها الأول $v_0 = 2$.
-<br>$v_n = 2 \times 2^n = 2^{n+1}$ ، $u_n = 2^{n+1} + 1$ ، و $\lim\limits_{n \to +\infty} u_n = +\infty$ (لأن $2 &gt; 1$).</li>
-<li>$w_n = \ln\left(2^{n+1}\right) = (n + 1)\ln 2$، و $w_{n+1} - w_n = \ln 2$: حسابية أساسها <b>$\ln 2$</b> وحدها الأول <b>$w_0 = \ln 2$</b>.</li>
-<li>$S_n = \dfrac{(n+1)(w_0 + w_n)}{2} = \dfrac{(n+1)\big(\ln 2 + (n+1)\ln 2\big)}{2} = \dfrac{(n+1)(n+2)}{2}\ln 2$</li>
-</ol>
+<p data-pts="0.5">$u_1 = 2 \times 3 - 1 = 5$ ، &nbsp; $u_2 = 2 \times 5 - 1 = 9$</p>
+<p data-pts="1">$v_{n+1} = u_{n+1} - 1 = 2u_n - 2 = 2(u_n - 1) = 2v_n$: المتتالية $(v_n)$ هندسية أساسها $q = 2$ وحدها الأول $v_0 = u_0 - 1 = 2$.</p>
+<p data-pts="0.75">$v_n = v_0 \times q^n = 2 \times 2^n = 2^{n+1}$ ومنه $u_n = v_n + 1 = 2^{n+1} + 1$.</p>
+<p data-pts="0.5">بما أن $2 &gt; 1$ فإن $\lim\limits_{n \to +\infty} 2^{n+1} = +\infty$، إذن $\lim\limits_{n \to +\infty} u_n = +\infty$.</p>
+<p data-pts="1.25">$w_n = \ln\left(2^{n+1}\right) = (n + 1)\ln 2$، و $w_{n+1} - w_n = (n+2)\ln 2 - (n+1)\ln 2 = \ln 2$ (ثابت): $(w_n)$ حسابية أساسها <b>$\ln 2$</b> وحدها الأول <b>$w_0 = \ln 2$</b>.</p>
+<p data-pts="1">مجموع $n+1$ حدًا متتابعًا: $S_n = \dfrac{(n+1)(w_0 + w_n)}{2} = \dfrac{(n+1)\big(\ln 2 + (n+1)\ln 2\big)}{2} = \dfrac{(n+1)(n+2)}{2}\ln 2$</p>
 </div>
-<div class="ex">
+<div class="ex" data-total="7">
 <h2>حل التمرين الرابع</h2>
-<ol>
-<li>$\lim\limits_{x \to -\infty} x e^x = 0$ و $\lim\limits_{x \to -\infty} e^x = 0$، إذن $\lim\limits_{x \to -\infty} f(x) = 1$: المستقيم $y = 1$ <b>مقارب أفقي</b> بجوار $-\infty$.
-<br>$\lim\limits_{x \to +\infty} f(x) = +\infty$.</li>
-<li>$f'(x) = e^x + (x - 1)e^x = x e^x$. إشارتها من إشارة $x$: $f$ متناقصة على $]-\infty\,;0]$ ومتزايدة على $[0\,;+\infty[$، و $f(0) = -1 + 1 = 0$.</li>
-<li>القيمة الحدية الصغرى لـ $f$ هي $f(0) = 0$، إذن $f(x) \geq 0$ من أجل كل $x$.</li>
-<li>$f(1) = 1$ ، $f'(1) = e$: &nbsp; $(T): y = e(x - 1) + 1$ أي <b class="ans">$y = ex - e + 1$</b>.</li>
-<li>$F'(x) = e^x + (x - 2)e^x + 1 = (x - 1)e^x + 1 = f(x)$.</li>
-<li>بما أن $f(x) \geq 0$:
-$$\mathcal{A} = \int_0^1 f(x)\,dx = F(1) - F(0) = (-e + 1) - (-2) = 3 - e \approx 0{,}28\,\text{u.a}$$</li>
-</ol>
+<p data-pts="0.75">$\lim\limits_{x \to -\infty} x e^x = 0$ و $\lim\limits_{x \to -\infty} e^x = 0$، إذن $\lim\limits_{x \to -\infty} f(x) = 1$. التفسير: المستقيم ذو المعادلة $y = 1$ <b>مقارب أفقي</b> لـ $(C_f)$ بجوار $-\infty$.</p>
+<p data-pts="0.5">$\lim\limits_{x \to +\infty} (x - 1) = +\infty$ و $\lim\limits_{x \to +\infty} e^x = +\infty$، إذن $\lim\limits_{x \to +\infty} f(x) = +\infty$.</p>
+<p data-pts="1">مشتقة جداء: $f'(x) = 1 \times e^x + (x - 1)e^x = x e^x$.</p>
+<p data-pts="1.25">بما أن $e^x &gt; 0$ فإشارة $f'(x)$ من إشارة $x$: $f$ متناقصة تمامًا على $]-\infty\,;0]$ ومتزايدة تمامًا على $[0\,;+\infty[$، و $f(0) = -1 + 1 = 0$.</p>
+<table class="grid">
+<tr><th>$x$</th><td>$-\infty$</td><td>$0$</td><td>$+\infty$</td></tr>
+<tr><th>$f'(x)$</th><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+<tr><th>$f(x)$</th><td>$1$ ↘</td><td>$0$</td><td>↗ $+\infty$</td></tr>
+</table>
+<p data-pts="0.75">القيمة الحدية الصغرى لـ $f$ على $\mathbb{R}$ هي $f(0) = 0$، إذن من أجل كل $x \in \mathbb{R}$: $f(x) \geq 0$.</p>
+<p data-pts="1">$f(1) = 0 \times e + 1 = 1$ ، $f'(1) = e$: &nbsp; $(T): y = f'(1)(x - 1) + f(1) = e(x - 1) + 1$ أي <b class="ans">$y = ex - e + 1$</b>.</p>
+<p data-pts="0.75">$F'(x) = 1 \times e^x + (x - 2)e^x + 1 = (x - 1)e^x + 1 = f(x)$، إذن $F$ دالة أصلية لـ $f$ على $\mathbb{R}$.</p>
+<p data-pts="1">بما أن $f(x) \geq 0$ على $[0\,;1]$:
+$$\mathcal{A} = \int_0^1 f(x)\,dx = F(1) - F(0) = (-e + 1) - (-2) = 3 - e \approx 0{,}28\,\text{u.a}$$</p>
 </div>
 </section>
